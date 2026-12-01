@@ -1,0 +1,117 @@
+{
+  "checkpoint_sha256": "039586501e031fc5ed8dbe80fa362337087a906e6ed5d66c5fd42726ffacae33",
+  "input_source": "rtmw",
+  "profiles": {
+    "sentence": {
+      "status": "fitted_REAL06",
+      "samples": 3319,
+      "center": [
+        -0.0663373888431466,
+        -0.09864377400449291,
+        1.3390844858132798,
+        4.4677902257073026,
+        0.9049029289133725,
+        0.008354891984846572,
+        -0.00011634126488687218,
+        1.0
+      ],
+      "scale": [
+        0.9175132996948988,
+        0.9183214032112123,
+        0.3754666656514963,
+        0.23313661166597324,
+        0.03334626253053275,
+        0.006166159446592571,
+        0.0008913756536327123,
+        1e-06
+      ],
+      "coef": [
+        0.17869585675066488,
+        0.1704951894846155,
+        0.24017182964528175,
+        -0.3151791467723646,
+        -0.4696294275745806,
+        -0.2392715005597481,
+        0.39935605462928364,
+        0.0
+      ],
+      "intercept": 5.092460000944847,
+      "threshold": 0.0,
+      "selection_samples": 3330
+    },
+    "token": {
+      "status": "fitted_REAL06",
+      "samples": 10217,
+      "center": [
+        -0.02217862330762068,
+        -0.061891500341092386,
+        0.9627500784858585,
+        1.3226876420956748,
+        4.563450113982923,
+        1.5102091778342972
+      ],
+      "scale": [
+        0.05340047851824641,
+        0.13861314014635073,
+        0.08390656102955099,
+        0.257040544168641,
+        0.20801451317188638,
+        0.31919389070187526
+      ],
+      "coef": [
+        0.046204704274570615,
+        -0.14759701287928922,
+        0.4942952333670884,
+        0.8076757671219761,
+        0.41624624493518786,
+        0.239317814511809
+      ],
+      "intercept": 7.220768968930476,
+      "threshold": 0.0,
+      "selection_samples": 10234
+    },
+    "question": {
+      "status": "fitted_REAL06",
+      "samples": 3005,
+      "center": [
+        -12.817584911244186
+      ],
+      "scale": [
+        5.076124011254561
+      ],
+      "coef": [
+        2.360012447643415
+      ],
+      "intercept": -6.614177332998818,
+      "threshold": 0.39999999999999997,
+      "selection_samples": 3015
+    }
+  },
+  "schema_version": "sms-native15-profile-v1",
+  "model_name": "tcn",
+  "seed": 42,
+  "input_adaptation": "native15",
+  "abstention_threshold": 0.0,
+  "calibration_mode": "own_REAL06",
+  "calibration_evidence": {
+    "schema": "sms-own-extractor-calibration-v1",
+    "checkpoint_sha256": "039586501e031fc5ed8dbe80fa362337087a906e6ed5d66c5fd42726ffacae33",
+    "input_source": "rtmw",
+    "calibration_signers": [
+      "REAL06"
+    ],
+    "selection_signers": [
+      "REAL08"
+    ],
+    "calibration_predictions_sha256": "fc321b8ed4773d4277b0a03aa57de5f727a5e052b6faf6b9308a00fcefb4c0c9",
+    "selection_predictions_sha256": "2c2b5950f588630a242fdd7b10a98f5a28098aef223e38e5402c6997e0122777",
+    "calibration_manifest_sha256": "69bccb0a03e38b4137b714a4695fc437f6941ea750dc90de567bb7a5795039e8",
+    "selection_manifest_sha256": "ecb50aa6c8d13ca4abd58c0a4d1f6220ecbbc3b56f0e4634fb778324def96abd"
+  },
+  "calibration_source": "rtmw",
+  "compatible_input_sources": [
+    "rtmw"
+  ],
+  "quality_input_policy": "detector-score-times-observation-mask-mean-v1",
+  "model_id": "rtmw-data-r5-tcn-u97-seed42"
+}

@@ -1,0 +1,1703 @@
+{
+  "status": "passed",
+  "model_id": "rtmw-data-r5-tcn-u97-seed42",
+  "checkpoint_sha256": "039586501e031fc5ed8dbe80fa362337087a906e6ed5d66c5fd42726ffacae33",
+  "n": 100,
+  "matching_training_examples": 100,
+  "selection_used_training_predictions": true,
+  "scope": "training exemplars only; not a100% accuracy claim for unseen recordings",
+  "checks": [
+    {
+      "id": "D001",
+      "chosen_record_index": 142627,
+      "attempts": [
+        {
+          "record_index": 142627,
+          "source": "rtmw",
+          "glosses": [
+            "눈",
+            "아프다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D002",
+      "chosen_record_index": 141399,
+      "attempts": [
+        {
+          "record_index": 141399,
+          "source": "rtmw",
+          "glosses": [
+            "눈",
+            "나빠지다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D003",
+      "chosen_record_index": 140929,
+      "attempts": [
+        {
+          "record_index": 140929,
+          "source": "rtmw",
+          "glosses": [
+            "눈",
+            "괜찮다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D004",
+      "chosen_record_index": 142155,
+      "attempts": [
+        {
+          "record_index": 142155,
+          "source": "rtmw",
+          "glosses": [
+            "머리",
+            "통증"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D005",
+      "chosen_record_index": 142479,
+      "attempts": [
+        {
+          "record_index": 142479,
+          "source": "rtmw",
+          "glosses": [
+            "머리",
+            "붓다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D006",
+      "chosen_record_index": 139324,
+      "attempts": [
+        {
+          "record_index": 139324,
+          "source": "dwpose",
+          "glosses": [
+            "머리",
+            "괜찮다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D007",
+      "chosen_record_index": 140808,
+      "attempts": [
+        {
+          "record_index": 140808,
+          "source": "rtmw",
+          "glosses": [
+            "목",
+            "화상"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D008",
+      "chosen_record_index": 141538,
+      "attempts": [
+        {
+          "record_index": 141538,
+          "source": "rtmw",
+          "glosses": [
+            "목",
+            "나빠지다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D009",
+      "chosen_record_index": 141597,
+      "attempts": [
+        {
+          "record_index": 141597,
+          "source": "rtmw",
+          "glosses": [
+            "목",
+            "괜찮다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D010",
+      "chosen_record_index": 141928,
+      "attempts": [
+        {
+          "record_index": 141928,
+          "source": "rtmw",
+          "glosses": [
+            "회복",
+            "방법"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D011",
+      "chosen_record_index": 141678,
+      "attempts": [
+        {
+          "record_index": 141678,
+          "source": "rtmw",
+          "glosses": [
+            "얼굴",
+            "괜찮다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D012",
+      "chosen_record_index": 142295,
+      "attempts": [
+        {
+          "record_index": 142295,
+          "source": "rtmw",
+          "glosses": [
+            "입",
+            "아프다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D013",
+      "chosen_record_index": 140413,
+      "attempts": [
+        {
+          "record_index": 140413,
+          "source": "dwpose",
+          "glosses": [
+            "입",
+            "붓다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D014",
+      "chosen_record_index": 141526,
+      "attempts": [
+        {
+          "record_index": 141526,
+          "source": "rtmw",
+          "glosses": [
+            "입",
+            "괜찮다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D015",
+      "chosen_record_index": 141633,
+      "attempts": [
+        {
+          "record_index": 141633,
+          "source": "rtmw",
+          "glosses": [
+            "팔",
+            "화상"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D016",
+      "chosen_record_index": 140996,
+      "attempts": [
+        {
+          "record_index": 140996,
+          "source": "rtmw",
+          "glosses": [
+            "팔",
+            "떨다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D017",
+      "chosen_record_index": 140724,
+      "attempts": [
+        {
+          "record_index": 140725,
+          "source": "dwpose",
+          "glosses": [
+            "몸",
+            "떨다",
+            "내리다"
+          ],
+          "matches": false
+        },
+        {
+          "record_index": 140724,
+          "source": "dwpose",
+          "glosses": [
+            "몸",
+            "떨다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D018",
+      "chosen_record_index": 141043,
+      "attempts": [
+        {
+          "record_index": 141043,
+          "source": "rtmw",
+          "glosses": [
+            "몸",
+            "괜찮다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D019",
+      "chosen_record_index": 141105,
+      "attempts": [
+        {
+          "record_index": 141105,
+          "source": "rtmw",
+          "glosses": [
+            "체온",
+            "알다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D020",
+      "chosen_record_index": 142717,
+      "attempts": [
+        {
+          "record_index": 142717,
+          "source": "rtmw",
+          "glosses": [
+            "답답",
+            "숨차다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D021",
+      "chosen_record_index": 142685,
+      "attempts": [
+        {
+          "record_index": 142685,
+          "source": "rtmw",
+          "glosses": [
+            "숨차다",
+            "답답"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D022",
+      "chosen_record_index": 142266,
+      "attempts": [
+        {
+          "record_index": 142266,
+          "source": "rtmw",
+          "glosses": [
+            "숨차다",
+            "쓰러지다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D023",
+      "chosen_record_index": 142377,
+      "attempts": [
+        {
+          "record_index": 142377,
+          "source": "rtmw",
+          "glosses": [
+            "아프다",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D024",
+      "chosen_record_index": 142178,
+      "attempts": [
+        {
+          "record_index": 142178,
+          "source": "rtmw",
+          "glosses": [
+            "아프다",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D025",
+      "chosen_record_index": 139605,
+      "attempts": [
+        {
+          "record_index": 139605,
+          "source": "dwpose",
+          "glosses": [
+            "아프다",
+            "통역사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D026",
+      "chosen_record_index": 140824,
+      "attempts": [
+        {
+          "record_index": 140824,
+          "source": "rtmw",
+          "glosses": [
+            "상처",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D027",
+      "chosen_record_index": 141363,
+      "attempts": [
+        {
+          "record_index": 141363,
+          "source": "rtmw",
+          "glosses": [
+            "상처",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D028",
+      "chosen_record_index": 141350,
+      "attempts": [
+        {
+          "record_index": 141350,
+          "source": "rtmw",
+          "glosses": [
+            "상처",
+            "아프다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D029",
+      "chosen_record_index": 141114,
+      "attempts": [
+        {
+          "record_index": 141114,
+          "source": "rtmw",
+          "glosses": [
+            "상처",
+            "붓다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D030",
+      "chosen_record_index": 142244,
+      "attempts": [
+        {
+          "record_index": 142244,
+          "source": "rtmw",
+          "glosses": [
+            "상처",
+            "통증"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D031",
+      "chosen_record_index": 139908,
+      "attempts": [
+        {
+          "record_index": 139908,
+          "source": "dwpose",
+          "glosses": [
+            "화상",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D032",
+      "chosen_record_index": 141772,
+      "attempts": [
+        {
+          "record_index": 141772,
+          "source": "rtmw",
+          "glosses": [
+            "화상",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D033",
+      "chosen_record_index": 142654,
+      "attempts": [
+        {
+          "record_index": 142654,
+          "source": "rtmw",
+          "glosses": [
+            "화상",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D034",
+      "chosen_record_index": 142255,
+      "attempts": [
+        {
+          "record_index": 142255,
+          "source": "rtmw",
+          "glosses": [
+            "화상",
+            "통증"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D035",
+      "chosen_record_index": 141610,
+      "attempts": [
+        {
+          "record_index": 141611,
+          "source": "rtmw",
+          "glosses": [
+            "골절"
+          ],
+          "matches": false
+        },
+        {
+          "record_index": 141610,
+          "source": "rtmw",
+          "glosses": [
+            "골절",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D036",
+      "chosen_record_index": 141458,
+      "attempts": [
+        {
+          "record_index": 141458,
+          "source": "rtmw",
+          "glosses": [
+            "골절",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D037",
+      "chosen_record_index": 142471,
+      "attempts": [
+        {
+          "record_index": 142471,
+          "source": "rtmw",
+          "glosses": [
+            "쓰러지다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D038",
+      "chosen_record_index": 142322,
+      "attempts": [
+        {
+          "record_index": 142322,
+          "source": "rtmw",
+          "glosses": [
+            "쓰러지다",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D039",
+      "chosen_record_index": 142492,
+      "attempts": [
+        {
+          "record_index": 142492,
+          "source": "rtmw",
+          "glosses": [
+            "두근거리다",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D040",
+      "chosen_record_index": 141090,
+      "attempts": [
+        {
+          "record_index": 141090,
+          "source": "rtmw",
+          "glosses": [
+            "두근거리다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D041",
+      "chosen_record_index": 141290,
+      "attempts": [
+        {
+          "record_index": 141290,
+          "source": "rtmw",
+          "glosses": [
+            "떨다",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D042",
+      "chosen_record_index": 141942,
+      "attempts": [
+        {
+          "record_index": 141942,
+          "source": "rtmw",
+          "glosses": [
+            "떨다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D043",
+      "chosen_record_index": 141957,
+      "attempts": [
+        {
+          "record_index": 141957,
+          "source": "rtmw",
+          "glosses": [
+            "입원",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D044",
+      "chosen_record_index": 142166,
+      "attempts": [
+        {
+          "record_index": 142166,
+          "source": "rtmw",
+          "glosses": [
+            "입원",
+            "불가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D045",
+      "chosen_record_index": 142130,
+      "attempts": [
+        {
+          "record_index": 142130,
+          "source": "rtmw",
+          "glosses": [
+            "치료",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D046",
+      "chosen_record_index": 142216,
+      "attempts": [
+        {
+          "record_index": 142216,
+          "source": "rtmw",
+          "glosses": [
+            "치료",
+            "불가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D047",
+      "chosen_record_index": 140840,
+      "attempts": [
+        {
+          "record_index": 140840,
+          "source": "rtmw",
+          "glosses": [
+            "혈액형",
+            "모르다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D048",
+      "chosen_record_index": 141410,
+      "attempts": [
+        {
+          "record_index": 141410,
+          "source": "rtmw",
+          "glosses": [
+            "체온",
+            "모르다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D049",
+      "chosen_record_index": 140916,
+      "attempts": [
+        {
+          "record_index": 140916,
+          "source": "rtmw",
+          "glosses": [
+            "듣다",
+            "불가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D050",
+      "chosen_record_index": 141981,
+      "attempts": [
+        {
+          "record_index": 141981,
+          "source": "rtmw",
+          "glosses": [
+            "수어",
+            "불가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D051",
+      "chosen_record_index": 140143,
+      "attempts": [
+        {
+          "record_index": 140143,
+          "source": "dwpose",
+          "glosses": [
+            "목",
+            "통증",
+            "간호사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D052",
+      "chosen_record_index": 141220,
+      "attempts": [
+        {
+          "record_index": 141220,
+          "source": "rtmw",
+          "glosses": [
+            "목",
+            "통증",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D053",
+      "chosen_record_index": 140738,
+      "attempts": [
+        {
+          "record_index": 140738,
+          "source": "dwpose",
+          "glosses": [
+            "목",
+            "통증",
+            "치료"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D054",
+      "chosen_record_index": 141557,
+      "attempts": [
+        {
+          "record_index": 141557,
+          "source": "rtmw",
+          "glosses": [
+            "왼쪽",
+            "몸",
+            "통증"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D055",
+      "chosen_record_index": 140979,
+      "attempts": [
+        {
+          "record_index": 140979,
+          "source": "rtmw",
+          "glosses": [
+            "머리",
+            "통증",
+            "간호사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D056",
+      "chosen_record_index": 142351,
+      "attempts": [
+        {
+          "record_index": 142351,
+          "source": "rtmw",
+          "glosses": [
+            "머리",
+            "붓다",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D057",
+      "chosen_record_index": 141851,
+      "attempts": [
+        {
+          "record_index": 141851,
+          "source": "rtmw",
+          "glosses": [
+            "눈",
+            "붓다",
+            "간호사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D058",
+      "chosen_record_index": 141877,
+      "attempts": [
+        {
+          "record_index": 141877,
+          "source": "rtmw",
+          "glosses": [
+            "눈",
+            "상처",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D059",
+      "chosen_record_index": 142310,
+      "attempts": [
+        {
+          "record_index": 142310,
+          "source": "rtmw",
+          "glosses": [
+            "입",
+            "붓다",
+            "간호사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D060",
+      "chosen_record_index": 142453,
+      "attempts": [
+        {
+          "record_index": 142453,
+          "source": "rtmw",
+          "glosses": [
+            "입",
+            "아프다",
+            "구급차"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D061",
+      "chosen_record_index": 142620,
+      "attempts": [
+        {
+          "record_index": 142620,
+          "source": "rtmw",
+          "glosses": [
+            "몸",
+            "통증",
+            "치료"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D062",
+      "chosen_record_index": 139415,
+      "attempts": [
+        {
+          "record_index": 139415,
+          "source": "dwpose",
+          "glosses": [
+            "몸",
+            "화상",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D063",
+      "chosen_record_index": 141632,
+      "attempts": [
+        {
+          "record_index": 141632,
+          "source": "rtmw",
+          "glosses": [
+            "몸",
+            "화상",
+            "입원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D064",
+      "chosen_record_index": 141320,
+      "attempts": [
+        {
+          "record_index": 141320,
+          "source": "rtmw",
+          "glosses": [
+            "팔",
+            "화상",
+            "제발"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D065",
+      "chosen_record_index": 141534,
+      "attempts": [
+        {
+          "record_index": 141534,
+          "source": "rtmw",
+          "glosses": [
+            "혈액형",
+            "모르다",
+            "통역사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D066",
+      "chosen_record_index": 140698,
+      "attempts": [
+        {
+          "record_index": 140698,
+          "source": "dwpose",
+          "glosses": [
+            "급하다",
+            "쓰러지다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D067",
+      "chosen_record_index": 141391,
+      "attempts": [
+        {
+          "record_index": 141388,
+          "source": "rtmw",
+          "glosses": [
+            "급하다",
+            "떨다",
+            "길"
+          ],
+          "matches": false
+        },
+        {
+          "record_index": 141391,
+          "source": "rtmw",
+          "glosses": [
+            "급하다",
+            "떨다",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D068",
+      "chosen_record_index": 141520,
+      "attempts": [
+        {
+          "record_index": 141520,
+          "source": "rtmw",
+          "glosses": [
+            "급하다",
+            "두근거리다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D069",
+      "chosen_record_index": 141494,
+      "attempts": [
+        {
+          "record_index": 141494,
+          "source": "rtmw",
+          "glosses": [
+            "감염병",
+            "나빠지다",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D070",
+      "chosen_record_index": 141120,
+      "attempts": [
+        {
+          "record_index": 141120,
+          "source": "rtmw",
+          "glosses": [
+            "감염병",
+            "쓰러지다",
+            "입원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D071",
+      "chosen_record_index": 140754,
+      "attempts": [
+        {
+          "record_index": 140754,
+          "source": "dwpose",
+          "glosses": [
+            "당뇨병",
+            "나빠지다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D072",
+      "chosen_record_index": 141038,
+      "attempts": [
+        {
+          "record_index": 141038,
+          "source": "rtmw",
+          "glosses": [
+            "당뇨병",
+            "나빠지다",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D073",
+      "chosen_record_index": 141093,
+      "attempts": [
+        {
+          "record_index": 141093,
+          "source": "rtmw",
+          "glosses": [
+            "당뇨병",
+            "치료",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D074",
+      "chosen_record_index": 141227,
+      "attempts": [
+        {
+          "record_index": 141227,
+          "source": "rtmw",
+          "glosses": [
+            "중독",
+            "나빠지다",
+            "병원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D075",
+      "chosen_record_index": 141933,
+      "attempts": [
+        {
+          "record_index": 141933,
+          "source": "rtmw",
+          "glosses": [
+            "중독",
+            "나빠지다",
+            "의사"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D076",
+      "chosen_record_index": 141064,
+      "attempts": [
+        {
+          "record_index": 141064,
+          "source": "rtmw",
+          "glosses": [
+            "중독",
+            "숨차다",
+            "치료"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D077",
+      "chosen_record_index": 139257,
+      "attempts": [
+        {
+          "record_index": 139257,
+          "source": "dwpose",
+          "glosses": [
+            "중독",
+            "입원",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D078",
+      "chosen_record_index": 142590,
+      "attempts": [
+        {
+          "record_index": 142590,
+          "source": "rtmw",
+          "glosses": [
+            "임신",
+            "치료",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D079",
+      "chosen_record_index": 141145,
+      "attempts": [
+        {
+          "record_index": 141145,
+          "source": "rtmw",
+          "glosses": [
+            "환자",
+            "임신",
+            "입원"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D080",
+      "chosen_record_index": 142753,
+      "attempts": [
+        {
+          "record_index": 142753,
+          "source": "rtmw",
+          "glosses": [
+            "쓰러지다",
+            "의사",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D081",
+      "chosen_record_index": 141274,
+      "attempts": [
+        {
+          "record_index": 141274,
+          "source": "rtmw",
+          "glosses": [
+            "쓰러지다",
+            "입원",
+            "어떻게"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D082",
+      "chosen_record_index": 141073,
+      "attempts": [
+        {
+          "record_index": 141073,
+          "source": "rtmw",
+          "glosses": [
+            "쓰러지다",
+            "치료",
+            "어떻게"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D083",
+      "chosen_record_index": 142138,
+      "attempts": [
+        {
+          "record_index": 142138,
+          "source": "rtmw",
+          "glosses": [
+            "두근거리다",
+            "입원",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D084",
+      "chosen_record_index": 140893,
+      "attempts": [
+        {
+          "record_index": 140893,
+          "source": "rtmw",
+          "glosses": [
+            "떨다",
+            "치료",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D085",
+      "chosen_record_index": 141718,
+      "attempts": [
+        {
+          "record_index": 141718,
+          "source": "rtmw",
+          "glosses": [
+            "방금",
+            "몸",
+            "통증"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D086",
+      "chosen_record_index": 140769,
+      "attempts": [
+        {
+          "record_index": 140769,
+          "source": "dwpose",
+          "glosses": [
+            "목",
+            "붓다",
+            "구급차",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D087",
+      "chosen_record_index": 142589,
+      "attempts": [
+        {
+          "record_index": 142589,
+          "source": "rtmw",
+          "glosses": [
+            "눈",
+            "상처",
+            "구급차",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D088",
+      "chosen_record_index": 141063,
+      "attempts": [
+        {
+          "record_index": 141063,
+          "source": "rtmw",
+          "glosses": [
+            "입",
+            "붓다",
+            "구급차",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D089",
+      "chosen_record_index": 141470,
+      "attempts": [
+        {
+          "record_index": 141470,
+          "source": "rtmw",
+          "glosses": [
+            "목",
+            "화상",
+            "붓다",
+            "제발"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D090",
+      "chosen_record_index": 140766,
+      "attempts": [
+        {
+          "record_index": 140766,
+          "source": "dwpose",
+          "glosses": [
+            "몸",
+            "쓰러지다",
+            "의사",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D091",
+      "chosen_record_index": 141150,
+      "attempts": [
+        {
+          "record_index": 141150,
+          "source": "rtmw",
+          "glosses": [
+            "얼굴",
+            "찔리다",
+            "구급차",
+            "돕다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D092",
+      "chosen_record_index": 141723,
+      "attempts": [
+        {
+          "record_index": 141723,
+          "source": "rtmw",
+          "glosses": [
+            "두근거리다",
+            "쓰러지다",
+            "입원",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D093",
+      "chosen_record_index": 141027,
+      "attempts": [
+        {
+          "record_index": 141027,
+          "source": "rtmw",
+          "glosses": [
+            "떨다",
+            "쓰러지다",
+            "치료",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D094",
+      "chosen_record_index": 140716,
+      "attempts": [
+        {
+          "record_index": 140716,
+          "source": "dwpose",
+          "glosses": [
+            "화상",
+            "쓰러지다",
+            "입원",
+            "가능"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D095",
+      "chosen_record_index": 6366,
+      "attempts": [
+        {
+          "record_index": 6366,
+          "source": "rtmw",
+          "glosses": [
+            "병원",
+            "다음",
+            "내리다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D096",
+      "chosen_record_index": 7371,
+      "attempts": [
+        {
+          "record_index": 7371,
+          "source": "rtmw",
+          "glosses": [
+            "병원",
+            "다음",
+            "여기"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D097",
+      "chosen_record_index": 6396,
+      "attempts": [
+        {
+          "record_index": 6396,
+          "source": "rtmw",
+          "glosses": [
+            "병원",
+            "다음",
+            "차내리다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D098",
+      "chosen_record_index": 6411,
+      "attempts": [
+        {
+          "record_index": 6411,
+          "source": "rtmw",
+          "glosses": [
+            "병원",
+            "저기",
+            "다음",
+            "곳"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D099",
+      "chosen_record_index": 7461,
+      "attempts": [
+        {
+          "record_index": 7461,
+          "source": "rtmw",
+          "glosses": [
+            "병원",
+            "저기",
+            "다음",
+            "도착",
+            "내리다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    },
+    {
+      "id": "D100",
+      "chosen_record_index": 6456,
+      "attempts": [
+        {
+          "record_index": 6456,
+          "source": "rtmw",
+          "glosses": [
+            "병원",
+            "저기",
+            "다음",
+            "도착",
+            "차내리다"
+          ],
+          "matches": true
+        }
+      ],
+      "correct_training_example_found": true
+    }
+  ]
+}

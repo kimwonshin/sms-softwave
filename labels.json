@@ -1,0 +1,2767 @@
+[
+  {
+    "index": 1,
+    "gloss": "가능",
+    "video": "labels/001_가능.mp4",
+    "source_sample_id": "NIA_SL_WORD2493_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "cab1f5f109ac0217acbd181c4fd35a48653d64c51833c3748c1bacc58775a156",
+    "source_label_sha256": "7fc1c016c0295ad6283299e12cb5d91e58b0b321ae2096128270f08f272b373f",
+    "annotation_start_sec": 1.245,
+    "annotation_end_sec": 2.199,
+    "clip_start_sec": 1.0950000000000002,
+    "clip_end_sec": 2.3489999999999998,
+    "source_training_record_indices": [
+      126661,
+      126662,
+      126663
+    ],
+    "source_used_draw_count": 22,
+    "video_sha256": "897e2d195a5e54a691c0ee74692a2550f57032adad5e36a26b8725f146cd79e6",
+    "video_bytes": 21747,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 7001
+  },
+  {
+    "index": 2,
+    "gloss": "가다",
+    "video": "labels/002_가다.mp4",
+    "source_sample_id": "NIA_SL_SEN0580_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "7f52988742b273901a261c1b13cd44f6f5cf93e59db553a3ab3a076521865a8c",
+    "source_label_sha256": "5576cb4508b88956240244fb60a6d2fc54a1b4e6e15eff1e042380329169e4aa",
+    "annotation_start_sec": 2.327,
+    "annotation_end_sec": 4.007,
+    "clip_start_sec": 2.177,
+    "clip_end_sec": 4.157,
+    "source_training_record_indices": [
+      1834,
+      1835,
+      1836
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "0835faa439dac33643b66a7fe5861c3dec3fc9e036272134d2d2d4b04230cdcb",
+    "video_bytes": 26136,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 30758
+  },
+  {
+    "index": 3,
+    "gloss": "간호사",
+    "video": "labels/003_간호사.mp4",
+    "source_sample_id": "NIA_SL_WORD0187_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "e891978ccaa9225c7b383e27a2d76d03325f6e834adb0e758e62fab9691c3e0c",
+    "source_label_sha256": "34441dea0b57379d3445db80a366eb995daa8cecc9a279bdde43df6465f7dd44",
+    "annotation_start_sec": 1.51,
+    "annotation_end_sec": 3.329,
+    "clip_start_sec": 1.36,
+    "clip_end_sec": 3.479,
+    "source_training_record_indices": [
+      125926,
+      125927,
+      125928
+    ],
+    "source_used_draw_count": 35,
+    "video_sha256": "9cc4000f6c73933e529d5e070183398009270f23cc76bbf2273aa94d69c0a385",
+    "video_bytes": 37841,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8134
+  },
+  {
+    "index": 4,
+    "gloss": "감염병",
+    "video": "labels/004_감염병.mp4",
+    "source_sample_id": "NIA_SL_WORD2110_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "dd88b5318fee2dac0c18df065fc90cff8a2997fda16ddc26b9f9c7b206c3fb4b",
+    "source_label_sha256": "d23b03b3d759ece409a2fa6ec8270d0f7df7f33c929e5b448211b1b12f3d82c7",
+    "annotation_start_sec": 1.845,
+    "annotation_end_sec": 3.176,
+    "clip_start_sec": 1.695,
+    "clip_end_sec": 3.326,
+    "source_training_record_indices": [
+      126571,
+      126572,
+      126573
+    ],
+    "source_used_draw_count": 32,
+    "video_sha256": "c12c107f88e408c761f0cbd5187f4df1b3b339b21f89728b8d29f4af911aaedd",
+    "video_bytes": 26446,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3715
+  },
+  {
+    "index": 5,
+    "gloss": "건너다",
+    "video": "labels/005_건너다.mp4",
+    "source_sample_id": "NIA_SL_SEN0821_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "83cf85d7b809d9641cea4d936d5b40a2d74c9e0f27ec3feb3263077b75335aea",
+    "source_label_sha256": "872d07ac61ae1b4a43bbd68dd7d0eecb134a635c59f05faabbb94d6bcd7f0b18",
+    "annotation_start_sec": 2.139,
+    "annotation_end_sec": 3.556,
+    "clip_start_sec": 1.9889999999999999,
+    "clip_end_sec": 3.706,
+    "source_training_record_indices": [
+      3754,
+      3755,
+      3756
+    ],
+    "source_used_draw_count": 11,
+    "video_sha256": "fc5ef02504a1d5b82ed74d02d71016400711d30a4c0562916d731d882050d46c",
+    "video_bytes": 21900,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 17146
+  },
+  {
+    "index": 6,
+    "gloss": "고장",
+    "video": "labels/006_고장.mp4",
+    "source_sample_id": "NIA_SL_SEN1078_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "ce4e3d26a827c4f076ae9973608ec9c25c732b56abcaa1683dfe835bff66d134",
+    "source_label_sha256": "60fbb053806facf7a954c596da56d122fbb94572de165de7b90a9bf2b955d7a7",
+    "annotation_start_sec": 4.649,
+    "annotation_end_sec": 6.216,
+    "clip_start_sec": 4.499,
+    "clip_end_sec": 6.3660000000000005,
+    "source_training_record_indices": [
+      4429,
+      4430,
+      4431
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "a443a14bdf2e60daf2707c2533b8e90f3a938bdcf5ca55302969c45b18e6ba56",
+    "video_bytes": 22661,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 22116
+  },
+  {
+    "index": 7,
+    "gloss": "골절",
+    "video": "labels/007_골절.mp4",
+    "source_sample_id": "NIA_SL_WORD0387_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "e7649f7f49026b087913237ce7af01aa12198529bccd987c8c583e8bcf65eb7c",
+    "source_label_sha256": "f0e4e00fc60b81fb9928540b866ea17ff79b1f137a66528d320b439581504081",
+    "annotation_start_sec": 1.01,
+    "annotation_end_sec": 2.384,
+    "clip_start_sec": 0.86,
+    "clip_end_sec": 2.534,
+    "source_training_record_indices": [
+      125986,
+      125987,
+      125988
+    ],
+    "source_used_draw_count": 37,
+    "video_sha256": "5d34b90eee7abd0b0fce9de3e0a788fb25c97572b37ec03fd3fedcb0e7fdc21d",
+    "video_bytes": 26182,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 4456
+  },
+  {
+    "index": 8,
+    "gloss": "곳",
+    "video": "labels/008_곳.mp4",
+    "source_sample_id": "NIA_SL_SEN1008_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "003f17eae2e95cdac0e5c9500e7a3f2c0985118784212e85722b25b5d3f73c56",
+    "source_label_sha256": "23edd1d1a57892781842c5d683011f9185ba80dfd1f998939f16b476e17a5c12",
+    "annotation_start_sec": 3.607,
+    "annotation_end_sec": 5.084,
+    "clip_start_sec": 3.4570000000000003,
+    "clip_end_sec": 5.234,
+    "source_training_record_indices": [
+      4189,
+      4190,
+      4191
+    ],
+    "source_used_draw_count": 11,
+    "video_sha256": "2d24f9abaf94fcc3d0169caf7d9c370505e903dd00d31e5f5ebfb12f56633d7d",
+    "video_bytes": 24120,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 140529
+  },
+  {
+    "index": 9,
+    "gloss": "공항",
+    "video": "labels/009_공항.mp4",
+    "source_sample_id": "NIA_SL_SEN1177_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "d72ec172858c3c6aaf4f1e31ed4c2d89432d2a97c2f6ce36fa8ca3f12d374167",
+    "source_label_sha256": "b9a248c97a4729be68663e999f47080b12b705b3d19df82ab8ce63a229a3d99d",
+    "annotation_start_sec": 1.782,
+    "annotation_end_sec": 2.535,
+    "clip_start_sec": 1.6320000000000001,
+    "clip_end_sec": 2.685,
+    "source_training_record_indices": [
+      5464,
+      5465,
+      5466
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "4dfe1f07267649a215e1f97e215bd070d6e82af214b7ecaef9ea87af1ef03378",
+    "video_bytes": 19130,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 21693
+  },
+  {
+    "index": 10,
+    "gloss": "괜찮다",
+    "video": "labels/010_괜찮다.mp4",
+    "source_sample_id": "NIA_SL_WORD1381_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "d42a468e9921cfbd907a662c334e5cde90fde59549899be844ec99c3bb269075",
+    "source_label_sha256": "fc2a3725d6578dfc54eaad661dbb167deaf80154f8111ffd2a228d01ceab0068",
+    "annotation_start_sec": 1.63,
+    "annotation_end_sec": 2.545,
+    "clip_start_sec": 1.48,
+    "clip_end_sec": 2.695,
+    "source_training_record_indices": [
+      126436,
+      126437,
+      126438
+    ],
+    "source_used_draw_count": 34,
+    "video_sha256": "dada83c3e10fe4bfd431a3678b3d3ec0008e7f7fb929fcc5b2b5ff2a8e30e6ea",
+    "video_bytes": 13081,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3696
+  },
+  {
+    "index": 11,
+    "gloss": "구급차",
+    "video": "labels/011_구급차.mp4",
+    "source_sample_id": "NIA_SL_WORD0149_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "ed35a1ed41c0f81025063c9cfe09bc9930b1e442c61c8098165179e6805f2ed8",
+    "source_label_sha256": "5b4dc6763e535be3090d2ed0594c362f1225c96f655bb3a63640d96c076c71e0",
+    "annotation_start_sec": 1.531,
+    "annotation_end_sec": 3.595,
+    "clip_start_sec": 1.381,
+    "clip_end_sec": 3.745,
+    "source_training_record_indices": [
+      125881,
+      125882,
+      125883
+    ],
+    "source_used_draw_count": 37,
+    "video_sha256": "39ec16f732bf3a5d134a3c1f4de2e2d3086abb488d5c7ff3a6523b2851517ad2",
+    "video_bytes": 32856,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8129
+  },
+  {
+    "index": 12,
+    "gloss": "급하다",
+    "video": "labels/012_급하다.mp4",
+    "source_sample_id": "NIA_SL_WORD0026_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "06245118bf4fd6849ae94a6bde8260f1ddf11f00c37616496cd63f0090d67683",
+    "source_label_sha256": "fa27473d14e6901805f1f34d21a2e15897f4f1026beeeae47eb8af160bbc601e",
+    "annotation_start_sec": 2.097,
+    "annotation_end_sec": 3.601,
+    "clip_start_sec": 1.947,
+    "clip_end_sec": 3.751,
+    "source_training_record_indices": [
+      125791,
+      125792,
+      125793
+    ],
+    "source_used_draw_count": 16,
+    "video_sha256": "2432fe329b00033bbc472ce4ffe157b07e0507fa13ea91656734a6b324ea7335",
+    "video_bytes": 28207,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 4173
+  },
+  {
+    "index": 13,
+    "gloss": "기차",
+    "video": "labels/013_기차.mp4",
+    "source_sample_id": "NIA_SL_SEN0803_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "89bd048247c88330aedcc9a05d287504898147962f56162b4db4a99c8835b654",
+    "source_label_sha256": "cbbfd77c4260dd2267b9e2b93b3bed021279c0095d9c444348a8b71ff62586d8",
+    "annotation_start_sec": 2.065,
+    "annotation_end_sec": 3.023,
+    "clip_start_sec": 1.915,
+    "clip_end_sec": 3.173,
+    "source_training_record_indices": [
+      3484,
+      3485,
+      3486
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "9d3e026ae27e175cd8a0f878cf499a7295f4931b1b786b9fc45a2c994e92556a",
+    "video_bytes": 20475,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 15626
+  },
+  {
+    "index": 14,
+    "gloss": "길",
+    "video": "labels/014_길.mp4",
+    "source_sample_id": "NIA_SL_SEN1010_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "006c5ce26ff879bd3805b4d16a07a2ed57ede07e996726d2e90c5e5e48cac509",
+    "source_label_sha256": "52b1a841ac3614fa00052ca0c4c0c7f720dc73c85601690de108bbfbe3919681",
+    "annotation_start_sec": 2.476,
+    "annotation_end_sec": 4.194,
+    "clip_start_sec": 2.326,
+    "clip_end_sec": 4.344,
+    "source_training_record_indices": [
+      4219,
+      4221
+    ],
+    "source_used_draw_count": 8,
+    "video_sha256": "de2b576c382991b68b082ef367e0e967aec76006781725d657f4593326ccb8d5",
+    "video_bytes": 26370,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 7080
+  },
+  {
+    "index": 15,
+    "gloss": "나빠지다",
+    "video": "labels/015_나빠지다.mp4",
+    "source_sample_id": "NIA_SL_WORD0694_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "e9093726ef91cd08f3226b73d64c3dc410ec7caba3205dd2be7736dbf0b400eb",
+    "source_label_sha256": "e4521f07180af0a6d308427104387fc5bc72c28141a9c238fad4718e3f7e77de",
+    "annotation_start_sec": 1.482,
+    "annotation_end_sec": 3.099,
+    "clip_start_sec": 1.332,
+    "clip_end_sec": 3.249,
+    "source_training_record_indices": [
+      126061,
+      126062,
+      126063
+    ],
+    "source_used_draw_count": 36,
+    "video_sha256": "dc0c5f89e5f2b5a8d89159ea1ebdbb65334c167c9aa35fc5db0672810c87ca81",
+    "video_bytes": 34956,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 6583
+  },
+  {
+    "index": 16,
+    "gloss": "나사렛",
+    "video": "labels/016_나사렛.mp4",
+    "source_sample_id": "NIA_SL_SEN0843_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "1695ff82f5aa3c8689a7dad582b9ce1f1b47892c2819241b07e8d189053b45ed",
+    "source_label_sha256": "663f9593f058875d9ef1e13b7146bb6477e5295ba357ab9c886bfac8a1df97f8",
+    "annotation_start_sec": 1.544,
+    "annotation_end_sec": 2.955,
+    "clip_start_sec": 1.3940000000000001,
+    "clip_end_sec": 3.105,
+    "source_training_record_indices": [
+      3904,
+      3905,
+      3906
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "a64385065cf0eb0fcd81daa40855b61bdf0a149195efca1ffd2709406dd3e3f0",
+    "video_bytes": 22495,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 29978
+  },
+  {
+    "index": 17,
+    "gloss": "내리다",
+    "video": "labels/017_내리다.mp4",
+    "source_sample_id": "NIA_SL_SEN1692_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "5425b1e79be8e544fa33af1fa708885440d45d47c464a20513983ffaa065d735",
+    "source_label_sha256": "0a79903324e88aca6a97917da2d9b8cabd0b0659eca035d85a2859d5943033df",
+    "annotation_start_sec": 4.249,
+    "annotation_end_sec": 6.016,
+    "clip_start_sec": 4.098999999999999,
+    "clip_end_sec": 6.166,
+    "source_training_record_indices": [
+      7834,
+      7835,
+      7836
+    ],
+    "source_used_draw_count": 7,
+    "video_sha256": "06c44f89ed6417a934a5fec4e7508f82d446b0bed9acec1f9879a4fc5217c8c2",
+    "video_bytes": 25861,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 118317
+  },
+  {
+    "index": 18,
+    "gloss": "눈",
+    "video": "labels/018_눈.mp4",
+    "source_sample_id": "NIA_SL_WORD1372_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "f9eddee13570eabf891f0fc1676994152a89fec35e92276b915d6e679c1bc5f6",
+    "source_label_sha256": "03dfd209cdbdd4d3a47d170ee377888f390962e61bf452abb230b2dd832f5b64",
+    "annotation_start_sec": 1.677,
+    "annotation_end_sec": 2.284,
+    "clip_start_sec": 1.5270000000000001,
+    "clip_end_sec": 2.4339999999999997,
+    "source_training_record_indices": [
+      126406,
+      126407,
+      126408
+    ],
+    "source_used_draw_count": 33,
+    "video_sha256": "d67de3dfc2b6d6a2bb0be6c0f262ca0e8a1df6d42b03677d441dff03cdff8ee2",
+    "video_bytes": 12304,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 10038
+  },
+  {
+    "index": 19,
+    "gloss": "다음",
+    "video": "labels/019_다음.mp4",
+    "source_sample_id": "NIA_SL_SEN1746_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "c8ba5907a0bd7ead74988615b022b5ef0526a3dfa53d2a2b58097a0f7f03c19c",
+    "source_label_sha256": "8ceba181e38434bffaca3c637ffa1e4cbb0238731eb196a85c194d1d3145f053",
+    "annotation_start_sec": 4.17,
+    "annotation_end_sec": 6.095,
+    "clip_start_sec": 4.02,
+    "clip_end_sec": 6.245,
+    "source_training_record_indices": [
+      8044,
+      8045,
+      8046
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "fecbc9bd9703c6e8de67256ec596493b9444bedf86ef46a08e3b36be77abf31a",
+    "video_bytes": 23537,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 109898
+  },
+  {
+    "index": 20,
+    "gloss": "단말기터치",
+    "video": "labels/020_단말기터치.mp4",
+    "source_sample_id": "NIA_SL_SEN1078_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "ce4e3d26a827c4f076ae9973608ec9c25c732b56abcaa1683dfe835bff66d134",
+    "source_label_sha256": "60fbb053806facf7a954c596da56d122fbb94572de165de7b90a9bf2b955d7a7",
+    "annotation_start_sec": 1.846,
+    "annotation_end_sec": 2.816,
+    "clip_start_sec": 1.6960000000000002,
+    "clip_end_sec": 2.9659999999999997,
+    "source_training_record_indices": [
+      4429,
+      4430,
+      4431
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "3354bf7fc87d3525e7345e9a975bbe6cbd60846de13ed1e08dfcf0cfefcc7cea",
+    "video_bytes": 18707,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 14263
+  },
+  {
+    "index": 21,
+    "gloss": "답답",
+    "video": "labels/021_답답.mp4",
+    "source_sample_id": "NIA_SL_WORD1102_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "8b22df3bcac68659a8c61bf4e2b64f00bc528547e9311c6394234cb12ef5370e",
+    "source_label_sha256": "c2494e8f100af2491b239d21b936cae3998725f55836cda93c3fa6cf546e8985",
+    "annotation_start_sec": 1.627,
+    "annotation_end_sec": 2.844,
+    "clip_start_sec": 1.477,
+    "clip_end_sec": 2.9939999999999998,
+    "source_training_record_indices": [
+      126121,
+      126122,
+      126123
+    ],
+    "source_used_draw_count": 42,
+    "video_sha256": "317e50316773b72c79b710471407937c8d9b499eedbfc2b268c35f3011d6d9df",
+    "video_bytes": 16287,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 12713
+  },
+  {
+    "index": 22,
+    "gloss": "당뇨병",
+    "video": "labels/022_당뇨병.mp4",
+    "source_sample_id": "NIA_SL_WORD0033_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "6ead4f3edd49fce33559513eb53e9cd712bd6c846805371138829597a0c3e3e5",
+    "source_label_sha256": "ab15deac69b06b63c93baf94864e18e423259784e6138682b398e5ceda7b030f",
+    "annotation_start_sec": 2.373,
+    "annotation_end_sec": 4.57,
+    "clip_start_sec": 2.2230000000000003,
+    "clip_end_sec": 4.720000000000001,
+    "source_training_record_indices": [
+      125806,
+      125807,
+      125808
+    ],
+    "source_used_draw_count": 44,
+    "video_sha256": "8296ce43f0460311242b0c66821b49d0d822784f1c914f21c0d1eee65de92d81",
+    "video_bytes": 31719,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 4028
+  },
+  {
+    "index": 23,
+    "gloss": "도착",
+    "video": "labels/023_도착.mp4",
+    "source_sample_id": "NIA_SL_SEN1194_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0cb3b8c79e06750cc004a6fbd34a4af69563e24a602efb2b0f971810bda48b1f",
+    "source_label_sha256": "080eaa90f9a60168828a274b4d6ff242049c3741c2ddddcaa610805514f9f673",
+    "annotation_start_sec": 5.063,
+    "annotation_end_sec": 6.293,
+    "clip_start_sec": 4.912999999999999,
+    "clip_end_sec": 6.4430000000000005,
+    "source_training_record_indices": [
+      5704,
+      5705,
+      5706
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "27ef73caac490a762e0447c4edbceb7df70d65fdfa82f7edcc6a69f9aedef161",
+    "video_bytes": 24885,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 77589
+  },
+  {
+    "index": 24,
+    "gloss": "돈",
+    "video": "labels/024_돈.mp4",
+    "source_sample_id": "NIA_SL_SEN1930_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0353c921350f25ecf484aaa640dec076ac76f2bae9d08604459e614f3500b47e",
+    "source_label_sha256": "c6202260fcc8e1b14e5ec84f498f556ee4f1e5f6c7059a5e6ff0558fba78dd7c",
+    "annotation_start_sec": 1.661,
+    "annotation_end_sec": 3.006,
+    "clip_start_sec": 1.5110000000000001,
+    "clip_end_sec": 3.1559999999999997,
+    "source_training_record_indices": [
+      8854,
+      8855,
+      8856
+    ],
+    "source_used_draw_count": 18,
+    "video_sha256": "070c60e056b8e5e6746c186b480df18e213131d9668f7aa24d806b13e699d680",
+    "video_bytes": 22199,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 10956
+  },
+  {
+    "index": 25,
+    "gloss": "돕다",
+    "video": "labels/025_돕다.mp4",
+    "source_sample_id": "NIA_SL_WORD2388_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "da5e4f76bdb286cf2e827ee153ee3e6a6646ae4c656a2d14da354060e55ee1a4",
+    "source_label_sha256": "8623a73efd89ed485acbfd6266445c4f6e03d9ff595bc515be0ad91683162844",
+    "annotation_start_sec": 1.505,
+    "annotation_end_sec": 2.321,
+    "clip_start_sec": 1.355,
+    "clip_end_sec": 2.471,
+    "source_training_record_indices": [
+      126586,
+      126587,
+      126588
+    ],
+    "source_used_draw_count": 15,
+    "video_sha256": "26fe35fd5e96104013debf0886e524f27842b3697f1a7794323a1656d35cf525",
+    "video_bytes": 20163,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 6583
+  },
+  {
+    "index": 26,
+    "gloss": "두근거리다",
+    "video": "labels/026_두근거리다.mp4",
+    "source_sample_id": "NIA_SL_WORD1254_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "9b2b8de1e16c08b242b3595bef675b4e1cf096016c46263256e1407463f20844",
+    "source_label_sha256": "19e4890a60997bb44256e4e9e507364bb5a40334e2f22ef312b4bb0d75fa4f28",
+    "annotation_start_sec": 1.831,
+    "annotation_end_sec": 3.099,
+    "clip_start_sec": 1.681,
+    "clip_end_sec": 3.249,
+    "source_training_record_indices": [
+      126301,
+      126302,
+      126303
+    ],
+    "source_used_draw_count": 44,
+    "video_sha256": "8fdd012e856e2d26456f8deebaedce8f6b7d2d8d52d857f2ec897e92b021638f",
+    "video_bytes": 20917,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 9410
+  },
+  {
+    "index": 27,
+    "gloss": "듣다",
+    "video": "labels/027_듣다.mp4",
+    "source_sample_id": "NIA_SL_WORD1143_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "4eaad74811d804decc3a652cbd3bfe13ab3460791e9a635cd2d9d957f7aef7f8",
+    "source_label_sha256": "6107875a10ec1f5bba2a56ca7366a2507e2b26806a0d10a454aa98c0bc4b2f24",
+    "annotation_start_sec": 1.613,
+    "annotation_end_sec": 2.575,
+    "clip_start_sec": 1.463,
+    "clip_end_sec": 2.725,
+    "source_training_record_indices": [
+      126151,
+      126152,
+      126153
+    ],
+    "source_used_draw_count": 44,
+    "video_sha256": "e4b4e5554d7c471e56fefbcc9c48bcc36fc876c0e5293a4cfb3aae128df9f645",
+    "video_bytes": 15077,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3106
+  },
+  {
+    "index": 28,
+    "gloss": "떨다",
+    "video": "labels/028_떨다.mp4",
+    "source_sample_id": "NIA_SL_WORD1171_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "c7a55aee031323b76c9a7a3dea317b7dcf2938afc9339f8c0e59c357c07f76a4",
+    "source_label_sha256": "70e0cf65716ff6fa6a885863416c2143162c70cc6fd7efc94a865ced7eb90a47",
+    "annotation_start_sec": 1.732,
+    "annotation_end_sec": 2.989,
+    "clip_start_sec": 1.582,
+    "clip_end_sec": 3.139,
+    "source_training_record_indices": [
+      126196,
+      126197,
+      126198
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "1375c566511ede9ac46a7f91b35498b45b9e234300a9975ad447c0e24b6d6f2b",
+    "video_bytes": 17147,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8900
+  },
+  {
+    "index": 29,
+    "gloss": "맞다",
+    "video": "labels/029_맞다.mp4",
+    "source_sample_id": "NIA_SL_SEN1772_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "e402f60a3cb6df92e7b40d5b51fef6b754347473489db72521c2161c795a8186",
+    "source_label_sha256": "e163c0d75eda8c5164ad79ce0ee06e175a7a0cb6cba2b3a077c68ebe0a623c43",
+    "annotation_start_sec": 1.381,
+    "annotation_end_sec": 3.347,
+    "clip_start_sec": 1.231,
+    "clip_end_sec": 3.497,
+    "source_training_record_indices": [
+      8134,
+      8135,
+      8136
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "33a26c374cb1f318ac68db46a4a4dd982daa8cc3df7167917330c1cfd61ae757",
+    "video_bytes": 22613,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 96856
+  },
+  {
+    "index": 30,
+    "gloss": "머리",
+    "video": "labels/030_머리.mp4",
+    "source_sample_id": "NIA_SL_WORD1249_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "5a317169595c7490ee5d4ee8ae505fe6528ddd775551288daf5cf08ed9c649d3",
+    "source_label_sha256": "4ba051d0beb01bd54c51409c007d4e983acc99269663cae8ca3fc6ba990de963",
+    "annotation_start_sec": 1.821,
+    "annotation_end_sec": 2.917,
+    "clip_start_sec": 1.671,
+    "clip_end_sec": 3.0669999999999997,
+    "source_training_record_indices": [
+      126271,
+      126272,
+      126273
+    ],
+    "source_used_draw_count": 49,
+    "video_sha256": "121695697aa352a3a55d06af79137aba7c4dbde7db5f3bc0fe90b719a869f9da",
+    "video_bytes": 15905,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 6099
+  },
+  {
+    "index": 31,
+    "gloss": "명동",
+    "video": "labels/031_명동.mp4",
+    "source_sample_id": "NIA_SL_SEN0419_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "eb4a40e2adbe87a05a66821f2a1a7fa4b0c73f4c962a0841d1171fe67e5cfd56",
+    "source_label_sha256": "67d272cc837cad69b750f6c319eeae2a27a52d90700a48c25ff5ac1045c7c078",
+    "annotation_start_sec": 1.207,
+    "annotation_end_sec": 2.291,
+    "clip_start_sec": 1.0570000000000002,
+    "clip_end_sec": 2.441,
+    "source_training_record_indices": [
+      769,
+      770,
+      771
+    ],
+    "source_used_draw_count": 11,
+    "video_sha256": "63c5d5bcac5de783d76c8af93d94645513369addeac5860507dabfbd33e39918",
+    "video_bytes": 21095,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 20765
+  },
+  {
+    "index": 32,
+    "gloss": "모르다",
+    "video": "labels/032_모르다.mp4",
+    "source_sample_id": "NIA_SL_WORD2485_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "4b70ad6be6c05fa7274417e1152966458c3e410a3eee4ef8a9f96e640b94f1a5",
+    "source_label_sha256": "2c583ace5bb72f30c07b9f70ca38d018e143ad270d3583a92d87b983f6aee96d",
+    "annotation_start_sec": 1.43,
+    "annotation_end_sec": 2.246,
+    "clip_start_sec": 1.28,
+    "clip_end_sec": 2.396,
+    "source_training_record_indices": [
+      126646,
+      126647,
+      126648
+    ],
+    "source_used_draw_count": 21,
+    "video_sha256": "b9fcb8469c04bd8cc1094c249a566e316d99c41a34a153c0b2f04700b392a94c",
+    "video_bytes": 18011,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3039
+  },
+  {
+    "index": 33,
+    "gloss": "목",
+    "video": "labels/033_목.mp4",
+    "source_sample_id": "NIA_SL_WORD1376_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "63a55179c022429cf5c4f0d40dadb424c4dfceef5c2fb1e02c2af60559af912a",
+    "source_label_sha256": "01f964567983b9b2f0ca3ded21f46599621689aadf33a59560a2bb0c351bda35",
+    "annotation_start_sec": 1.81,
+    "annotation_end_sec": 2.568,
+    "clip_start_sec": 1.6600000000000001,
+    "clip_end_sec": 2.718,
+    "source_training_record_indices": [
+      126421,
+      126422,
+      126423
+    ],
+    "source_used_draw_count": 41,
+    "video_sha256": "1774791567443c3ddd9adb5eaf4d2f0f866659dd45fe93cb71fd5e6292d509fd",
+    "video_bytes": 12354,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 12204
+  },
+  {
+    "index": 34,
+    "gloss": "목적",
+    "video": "labels/034_목적.mp4",
+    "source_sample_id": "NIA_SL_SEN0578_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "aa4b0fad742ac9d3567c1fc50101515b9f65e0db544bf0ffaa4cf6753aabf7e5",
+    "source_label_sha256": "e68f25fb0ed039ef5b14688398aaf76089aba03480fdbe01cf8ece276c9769d5",
+    "annotation_start_sec": 2.42,
+    "annotation_end_sec": 3.619,
+    "clip_start_sec": 2.27,
+    "clip_end_sec": 3.769,
+    "source_training_record_indices": [
+      1804,
+      1805,
+      1806
+    ],
+    "source_used_draw_count": 7,
+    "video_sha256": "9ca1d186e0f1ffcf18a355eff86a5e69c33257757f5624b471bc0a4836245a34",
+    "video_bytes": 20666,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 3818
+  },
+  {
+    "index": 35,
+    "gloss": "몸",
+    "video": "labels/035_몸.mp4",
+    "source_sample_id": "NIA_SL_WORD1386_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "4d8337e0a8a8a9cecffc3acfcdf4263f2de0de84ab51cdcc4c4c297ac09f6715",
+    "source_label_sha256": "ee7c30f787a474b82b77892da13f0f3afa0240a846252129e14878bfc0f63d21",
+    "annotation_start_sec": 1.522,
+    "annotation_end_sec": 2.803,
+    "clip_start_sec": 1.372,
+    "clip_end_sec": 2.953,
+    "source_training_record_indices": [
+      126451,
+      126452,
+      126453
+    ],
+    "source_used_draw_count": 17,
+    "video_sha256": "f3253843dc8d5b8789c61911ede211bd819cb73169a6f045e066350c1746be38",
+    "video_bytes": 20556,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 15518
+  },
+  {
+    "index": 36,
+    "gloss": "무엇",
+    "video": "labels/036_무엇.mp4",
+    "source_sample_id": "NIA_SL_SEN1017_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "9c77e793aa0e3c839ee0d7b7b0946ebe9d820138a355a0d8951e07826c3eaa29",
+    "source_label_sha256": "34f5aec732807cd9bf2903a321ed6ba7eefe1f425f192c6dc5e9a552635d3893",
+    "annotation_start_sec": 2.62,
+    "annotation_end_sec": 4.168,
+    "clip_start_sec": 2.47,
+    "clip_end_sec": 4.3180000000000005,
+    "source_training_record_indices": [
+      4309,
+      4310,
+      4311
+    ],
+    "source_used_draw_count": 11,
+    "video_sha256": "c1ea7368f4d4a2e2811d9fe3da10f77d60be38c33f6ebe8cd0a0f643bcf3cde9",
+    "video_bytes": 19726,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 4598
+  },
+  {
+    "index": 37,
+    "gloss": "물건",
+    "video": "labels/037_물건.mp4",
+    "source_sample_id": "NIA_SL_SEN0150_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "67f0ce5966563dd1a331d8a8b2279d090e6ae530e0f4aea9c5587765743ccf9c",
+    "source_label_sha256": "9967e8df8a3c680d36ec400efaac7ddc9861ce560a58a243eba5d501f1aa7bd8",
+    "annotation_start_sec": 2.077,
+    "annotation_end_sec": 2.577,
+    "clip_start_sec": 1.927,
+    "clip_end_sec": 2.727,
+    "source_training_record_indices": [
+      289,
+      290,
+      291
+    ],
+    "source_used_draw_count": 10,
+    "video_sha256": "02c447c39d6a3c289cf85b554d5ed1a789ecdc1c5df7a387b3944982a59d2063",
+    "video_bytes": 17047,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 3130
+  },
+  {
+    "index": 38,
+    "gloss": "바꾸다",
+    "video": "labels/038_바꾸다.mp4",
+    "source_sample_id": "NIA_SL_SEN0178_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "abcdf52ad892c38d48566fe07264ad3e51824036cc55e28775e48f700957eb76",
+    "source_label_sha256": "4cc32f9393e0c61567827c3f3ed02167e45e4df99f6300ebd00c3bf8cb1f74c4",
+    "annotation_start_sec": 2.527,
+    "annotation_end_sec": 3.082,
+    "clip_start_sec": 2.3770000000000002,
+    "clip_end_sec": 3.2319999999999998,
+    "source_training_record_indices": [
+      319,
+      320,
+      321
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "a2da6fa9bbc00d5e3cb6414dc6cfc329d66a79a51f6368311042609dc50ed480",
+    "video_bytes": 11626,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 1705
+  },
+  {
+    "index": 39,
+    "gloss": "방금",
+    "video": "labels/039_방금.mp4",
+    "source_sample_id": "NIA_SL_WORD0320_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "1d4fb3e48b8857fbcb78fb1bde33630927305bfec244463921b44d1cb1577c37",
+    "source_label_sha256": "15df4c0d2dc5b69af4c1be8e68f56887ddfc054c9d676a019877203bec017050",
+    "annotation_start_sec": 0.969,
+    "annotation_end_sec": 2.042,
+    "clip_start_sec": 0.819,
+    "clip_end_sec": 2.1919999999999997,
+    "source_training_record_indices": [
+      125956,
+      125957,
+      125958
+    ],
+    "source_used_draw_count": 48,
+    "video_sha256": "cef059148caf55f3ae62ad5704e3640e6689553d6ed8c76d11d3a168ddcc9880",
+    "video_bytes": 18222,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 7023
+  },
+  {
+    "index": 40,
+    "gloss": "방법",
+    "video": "labels/040_방법.mp4",
+    "source_sample_id": "NIA_SL_SEN0392_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "8db0a65b54a1869d88e3c6d521bfde82eeb814863162a6e2077f163d2d8dd567",
+    "source_label_sha256": "39d0a3fd0b1ad380e5da6a5a7ca1f2fbf6719de35a7ccb816ad6e1a77c5c0519",
+    "annotation_start_sec": 3.973,
+    "annotation_end_sec": 5.175,
+    "clip_start_sec": 3.823,
+    "clip_end_sec": 5.325,
+    "source_training_record_indices": [
+      679,
+      680,
+      681
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "900a15a4c6762dc82ee9af8850782fc3c55e9f08530d568238e06da68cae1f1f",
+    "video_bytes": 17368,
+    "training_corpora": [
+      "compositional",
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 1209
+  },
+  {
+    "index": 41,
+    "gloss": "버스",
+    "video": "labels/041_버스.mp4",
+    "source_sample_id": "NIA_SL_SEN1193_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "b41f112519bb1f9ec15ac3c4f6a9ecfc65d6c06a1c27dd7cd5c716e14d766639",
+    "source_label_sha256": "f6187ea190754546ea13e6ecea1558a59dc2dd058b40b88c2dc4d65834f3daf5",
+    "annotation_start_sec": 1.79,
+    "annotation_end_sec": 2.806,
+    "clip_start_sec": 1.6400000000000001,
+    "clip_end_sec": 2.956,
+    "source_training_record_indices": [
+      5689,
+      5690,
+      5691
+    ],
+    "source_used_draw_count": 19,
+    "video_sha256": "3b982bd65b90affcd2d18cd9ba1a9fb1ebbbe714e624c30eef50ff77b8181621",
+    "video_bytes": 22917,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 60581
+  },
+  {
+    "index": 42,
+    "gloss": "병원",
+    "video": "labels/042_병원.mp4",
+    "source_sample_id": "NIA_SL_WORD1496_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "447f9f93aff0f7ced1483824c68a07f4d6c18ad6b7e6c1aaf8a8b750105c8dbe",
+    "source_label_sha256": "8c6b8b560342fa81f1b03b6cc9598c0f46df461db407aef8a816b7b8f71700a9",
+    "annotation_start_sec": 1.679,
+    "annotation_end_sec": 2.58,
+    "clip_start_sec": 1.5290000000000001,
+    "clip_end_sec": 2.73,
+    "source_training_record_indices": [
+      126466,
+      126467,
+      126468
+    ],
+    "source_used_draw_count": 34,
+    "video_sha256": "bfa3cbdaa3b84bd282e47cd610ea4a19b53e96b60989cf9c0f0bb05c5872a742",
+    "video_bytes": 15935,
+    "training_corpora": [
+      "compositional",
+      "sentence",
+      "word"
+    ],
+    "total_training_draws_containing_label": 22261
+  },
+  {
+    "index": 43,
+    "gloss": "보다",
+    "video": "labels/043_보다.mp4",
+    "source_sample_id": "NIA_SL_SEN1177_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "d72ec172858c3c6aaf4f1e31ed4c2d89432d2a97c2f6ce36fa8ca3f12d374167",
+    "source_label_sha256": "b9a248c97a4729be68663e999f47080b12b705b3d19df82ab8ce63a229a3d99d",
+    "annotation_start_sec": 3.374,
+    "annotation_end_sec": 4.436,
+    "clip_start_sec": 3.224,
+    "clip_end_sec": 4.586,
+    "source_training_record_indices": [
+      5464,
+      5465,
+      5466
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "b58be72090eb73be2531b72f5110c134c774bb6bc41442a1465848ea2eb88a8b",
+    "video_bytes": 22844,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 23108
+  },
+  {
+    "index": 44,
+    "gloss": "불가능",
+    "video": "labels/044_불가능.mp4",
+    "source_sample_id": "NIA_SL_WORD1878_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "7102b16e6d87ab1f9a4d583ee612547a055f20cb350742602c0ef88d064051bb",
+    "source_label_sha256": "3dc08aaf5f8197ad47572b6c1be669c38c33a9449ab0a5dfe0c6a78f458f0db6",
+    "annotation_start_sec": 1.033,
+    "annotation_end_sec": 2.231,
+    "clip_start_sec": 0.8829999999999999,
+    "clip_end_sec": 2.381,
+    "source_training_record_indices": [
+      126541,
+      126542,
+      126543
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "5279ee81329ecb8ff1b9bff6a15e71a2129d72d494ad127771673b6213890274",
+    "video_bytes": 21821,
+    "training_corpora": [
+      "compositional",
+      "sentence",
+      "word"
+    ],
+    "total_training_draws_containing_label": 18656
+  },
+  {
+    "index": 45,
+    "gloss": "불량",
+    "video": "labels/045_불량.mp4",
+    "source_sample_id": "NIA_SL_SEN1137_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0c5d4d6e0e20f7fe7195a71bd0d621e3dca15f96bb598f1c96319318a3651c05",
+    "source_label_sha256": "538d28e26564ecbd0c18eaf3f1a0403005f793670bda929f830ace25cafa435e",
+    "annotation_start_sec": 3.022,
+    "annotation_end_sec": 4.327,
+    "clip_start_sec": 2.872,
+    "clip_end_sec": 4.477,
+    "source_training_record_indices": [
+      4954,
+      4955,
+      4956
+    ],
+    "source_used_draw_count": 16,
+    "video_sha256": "e293cd04f88b4763090974df72f8f5f1ed9a00d30e755a861110f610495bf459",
+    "video_bytes": 17806,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 13875
+  },
+  {
+    "index": 46,
+    "gloss": "붓다",
+    "video": "labels/046_붓다.mp4",
+    "source_sample_id": "NIA_SL_WORD1536_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "4526b4fd95df8f000951b7b244d9b5f6934fb6f1ba7553db81e38a98c124dcf1",
+    "source_label_sha256": "d7ede6d64ee51d7cd1146894ee7481d1c5ca5180cb26abc9d5614cb96d544b54",
+    "annotation_start_sec": 1.503,
+    "annotation_end_sec": 2.668,
+    "clip_start_sec": 1.353,
+    "clip_end_sec": 2.818,
+    "source_training_record_indices": [
+      126496,
+      126497,
+      126498
+    ],
+    "source_used_draw_count": 41,
+    "video_sha256": "78b16257076bb49454952bdd3f8637295bc771390abefa7f6523efdf6eef88e3",
+    "video_bytes": 25364,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 10928
+  },
+  {
+    "index": 47,
+    "gloss": "사거리",
+    "video": "labels/047_사거리.mp4",
+    "source_sample_id": "NIA_SL_SEN1691_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "145b1b3ea9f031bf7cbdc5a7ba33d072aa2fd341c2fd8f2e89b95c0d746be98c",
+    "source_label_sha256": "7a66c0c0188621d717a91aeba1efe2ffc65a338f4525c3dbe3aded0e1c182fd2",
+    "annotation_start_sec": 1.621,
+    "annotation_end_sec": 3.355,
+    "clip_start_sec": 1.471,
+    "clip_end_sec": 3.505,
+    "source_training_record_indices": [
+      7819,
+      7820,
+      7821
+    ],
+    "source_used_draw_count": 7,
+    "video_sha256": "84eae0aadaee3f3c0a6b383b65a18bc0fccc00d33d5cc4625ab8b2274b738bb5",
+    "video_bytes": 23786,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 19867
+  },
+  {
+    "index": 48,
+    "gloss": "사용",
+    "video": "labels/048_사용.mp4",
+    "source_sample_id": "NIA_SL_SEN1088_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "c80f1055e8bdd419d484c4192fb167f30f6ab471b33fdbbd40691b3097c7bc8b",
+    "source_label_sha256": "e7899dce67dceeb844dea50e1777a703d05e71b52f442e9c1fb419b50fb2fe67",
+    "annotation_start_sec": 3.132,
+    "annotation_end_sec": 4.06,
+    "clip_start_sec": 2.982,
+    "clip_end_sec": 4.21,
+    "source_training_record_indices": [
+      4579,
+      4580,
+      4581
+    ],
+    "source_used_draw_count": 8,
+    "video_sha256": "1cd83780d85318dac7750367f4e24246bc5bf8b36b8a9aa6520e9505fe489654",
+    "video_bytes": 18948,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 28722
+  },
+  {
+    "index": 49,
+    "gloss": "상처",
+    "video": "labels/049_상처.mp4",
+    "source_sample_id": "NIA_SL_WORD1519_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "2c6d7032b1ecfaa7ae296d47504cc29422b13258bd9538adcac470645f3e2280",
+    "source_label_sha256": "56340937669ea35bc6a99920ce70f73445d5bc9adc0963a3b107476c3fb2b222",
+    "annotation_start_sec": 1.634,
+    "annotation_end_sec": 3.137,
+    "clip_start_sec": 1.484,
+    "clip_end_sec": 3.287,
+    "source_training_record_indices": [
+      126481,
+      126482,
+      126483
+    ],
+    "source_used_draw_count": 40,
+    "video_sha256": "ec7dfbfcec56d45b6b98976e24fed6a731ff03634eb72aa5c39ae4a3c5a0a7ff",
+    "video_bytes": 32673,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8181
+  },
+  {
+    "index": 50,
+    "gloss": "샛길",
+    "video": "labels/050_샛길.mp4",
+    "source_sample_id": "NIA_SL_SEN1670_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "b33990d0734639aa05234105748ebc79db464db0229cb7bf9abca8ee2f30a1bb",
+    "source_label_sha256": "46d73a2ed050434ed7e179fa3c92ba22566ce373509d86a68e620f4c061a0e4c",
+    "annotation_start_sec": 2.275,
+    "annotation_end_sec": 4.158,
+    "clip_start_sec": 2.125,
+    "clip_end_sec": 4.308000000000001,
+    "source_training_record_indices": [
+      7654,
+      7655,
+      7656
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "095476427116e282aaa3507cb044d55ea7ee0e770c0de36f7fb9e6608a26ffb4",
+    "video_bytes": 25556,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 27161
+  },
+  {
+    "index": 51,
+    "gloss": "수어",
+    "video": "labels/051_수어.mp4",
+    "source_sample_id": "NIA_SL_WORD0003_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "eeb679d729e6e7639ef025cb2616e4872b1549270dbc9f932cd163fd0cbe1cb3",
+    "source_label_sha256": "c0e4606b092c2b07da9e81b8cf4aa7aa9c1a5f26ad8e0c4a1bd04cc2dd57a18d",
+    "annotation_start_sec": 1.052,
+    "annotation_end_sec": 2.138,
+    "clip_start_sec": 0.902,
+    "clip_end_sec": 2.288,
+    "source_training_record_indices": [
+      125776,
+      125777,
+      125778
+    ],
+    "source_used_draw_count": 46,
+    "video_sha256": "341928730ef4d2b206d0a7ffca16f70c751877733716fd8ee408183f92ce755f",
+    "video_bytes": 27689,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 2757
+  },
+  {
+    "index": 52,
+    "gloss": "숨차다",
+    "video": "labels/052_숨차다.mp4",
+    "source_sample_id": "NIA_SL_WORD0664_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "b088f7f34d5f151e1439e6d65ef91d11001027db1f39547421ade62977b7bd9e",
+    "source_label_sha256": "90b90057b7d1e801d9f7eb9dad63f6dd3eca6ea7d25adc73a9ba8dc9cb62b495",
+    "annotation_start_sec": 1.625,
+    "annotation_end_sec": 2.916,
+    "clip_start_sec": 1.475,
+    "clip_end_sec": 3.066,
+    "source_training_record_indices": [
+      126031,
+      126032,
+      126033
+    ],
+    "source_used_draw_count": 40,
+    "video_sha256": "280275b4c210981c5dd2b7e4ede18a31cb32b89ac625b31199070bfdeeae5836",
+    "video_bytes": 23226,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 15650
+  },
+  {
+    "index": 53,
+    "gloss": "신호등",
+    "video": "labels/053_신호등.mp4",
+    "source_sample_id": "NIA_SL_SEN1612_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "fca4784e5cae6cb86cb2117bed0181543b84cf4eca818239ac95cd4cc98abb27",
+    "source_label_sha256": "c1ece375b85418d4cc2203c723de6302866f4f2a3d08f05e213e2922d6bfab5b",
+    "annotation_start_sec": 1.579,
+    "annotation_end_sec": 2.783,
+    "clip_start_sec": 1.429,
+    "clip_end_sec": 2.933,
+    "source_training_record_indices": [
+      7099,
+      7100,
+      7101
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "609301c6d087b9a20f0d385fb91b22a0d438a17af895c402bb19a5111a12f5de",
+    "video_bytes": 26177,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 25647
+  },
+  {
+    "index": 54,
+    "gloss": "실종",
+    "video": "labels/054_실종.mp4",
+    "source_sample_id": "NIA_SL_SEN1823_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "8b4396b98de5fd518d4d4f9e1ba4c3d0f6706b0078a575802ead8861e00e43d8",
+    "source_label_sha256": "eea971d828630084b96021825f06173818bb16f0f34f5dc741986d4108bac702",
+    "annotation_start_sec": 2.725,
+    "annotation_end_sec": 3.862,
+    "clip_start_sec": 2.575,
+    "clip_end_sec": 4.0120000000000005,
+    "source_training_record_indices": [
+      8224,
+      8225,
+      8226
+    ],
+    "source_used_draw_count": 10,
+    "video_sha256": "910c749179dd34920c9139f3b9f23976dcddcc4a57b8b39fe7fc356c58ca9147",
+    "video_bytes": 19305,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 6176
+  },
+  {
+    "index": 55,
+    "gloss": "쓰러지다",
+    "video": "labels/055_쓰러지다.mp4",
+    "source_sample_id": "NIA_SL_WORD0571_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "8e17fe8e3716932d2da228eeb297d13e593f2aca5ac3a324717d7030c51c76f7",
+    "source_label_sha256": "326b6231a290053f23aa400935d308fd160ffa94bd9cac939d64e9b0b632fcb9",
+    "annotation_start_sec": 1.23,
+    "annotation_end_sec": 2.927,
+    "clip_start_sec": 1.08,
+    "clip_end_sec": 3.077,
+    "source_training_record_indices": [
+      126001,
+      126002,
+      126003
+    ],
+    "source_used_draw_count": 20,
+    "video_sha256": "0b644df68a69b75284f4c2ff1ee2b384cd66961891506827c44c8ffe8e2315a8",
+    "video_bytes": 31554,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 13678
+  },
+  {
+    "index": 56,
+    "gloss": "아프다",
+    "video": "labels/056_아프다.mp4",
+    "source_sample_id": "NIA_SL_WORD1152_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "683be56d23ff2f94f9cb86d6c5fe0422b40fefaeadbdd3b63636a909decdb3a1",
+    "source_label_sha256": "b94647385258c72592137814801f576c64e4fa512430fefa8fafd92a9b1b7fc2",
+    "annotation_start_sec": 1.176,
+    "annotation_end_sec": 2.256,
+    "clip_start_sec": 1.026,
+    "clip_end_sec": 2.4059999999999997,
+    "source_training_record_indices": [
+      126181,
+      126182,
+      126183
+    ],
+    "source_used_draw_count": 33,
+    "video_sha256": "0ce913ff4fd005b9729e8097a4439572e5eb8b15af1a771f64352ac92f1ca079",
+    "video_bytes": 15058,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8129
+  },
+  {
+    "index": 57,
+    "gloss": "안되다",
+    "video": "labels/057_안되다.mp4",
+    "source_sample_id": "NIA_SL_SEN1140_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "b37cd289eb4a23a9f6d0dae23653786cc5a0c9713ed2cca683fd9cdf897167a3",
+    "source_label_sha256": "88c8e5526d09c4b7359e56e1bc7046544802c3ce0c834d517279540c9df1b716",
+    "annotation_start_sec": 3.304,
+    "annotation_end_sec": 4.794,
+    "clip_start_sec": 3.154,
+    "clip_end_sec": 4.944,
+    "source_training_record_indices": [
+      4999,
+      5000,
+      5001
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "bf74ea3afa452dc20ca48c0192e013b1f6638effd2756e86a9c92cf00fd5084f",
+    "video_bytes": 22954,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 45585
+  },
+  {
+    "index": 58,
+    "gloss": "알다",
+    "video": "labels/058_알다.mp4",
+    "source_sample_id": "NIA_SL_WORD1194_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0e20eb330436357f368bc3df3744e5dbf42f23783bc0ca55b698d9fdbc656f25",
+    "source_label_sha256": "3cc92474f5da33094702a8c2846cf2f478ba7179a448c2be62bcbdf93e7e8767",
+    "annotation_start_sec": 1.807,
+    "annotation_end_sec": 3.148,
+    "clip_start_sec": 1.657,
+    "clip_end_sec": 3.298,
+    "source_training_record_indices": [
+      126226,
+      126227,
+      126228
+    ],
+    "source_used_draw_count": 20,
+    "video_sha256": "891961ca2f54b41e8236f3c623287ec9c632018e072c3750471e50c05ace6bcc",
+    "video_bytes": 18507,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 2794
+  },
+  {
+    "index": 59,
+    "gloss": "어떻게",
+    "video": "labels/059_어떻게.mp4",
+    "source_sample_id": "NIA_SL_WORD0331_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "7c37466ac54e1e1f8179ad54b065f65b179b943902df125fd854a7ae1314c0cd",
+    "source_label_sha256": "0ae0a680ead52946655b44d24bd2c473ab317fabf910b0a7dbbfde51022aea01",
+    "annotation_start_sec": 1.035,
+    "annotation_end_sec": 2.43,
+    "clip_start_sec": 0.8849999999999999,
+    "clip_end_sec": 2.58,
+    "source_training_record_indices": [
+      125971,
+      125972,
+      125973
+    ],
+    "source_used_draw_count": 40,
+    "video_sha256": "7c83e26e3c0c56ca4b09908fd2cbc94aad82c86d78f4607fcd08eb8e843ff14d",
+    "video_bytes": 26502,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3123
+  },
+  {
+    "index": 60,
+    "gloss": "얼굴",
+    "video": "labels/060_얼굴.mp4",
+    "source_sample_id": "NIA_SL_WORD1210_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "910210e8d641b1f67702dbed7d801f8e5b0b20aae8a19de6a5de3e96c076522a",
+    "source_label_sha256": "e9fc15114c33245896a9f8b7056329404bfa662d7231835cf0ef0f0acefc27fa",
+    "annotation_start_sec": 1.728,
+    "annotation_end_sec": 3.116,
+    "clip_start_sec": 1.578,
+    "clip_end_sec": 3.266,
+    "source_training_record_indices": [
+      126241,
+      126242,
+      126243
+    ],
+    "source_used_draw_count": 49,
+    "video_sha256": "2ecc27942c4728cdfea9c6c8dbb6aa290379d5d9523718925ff30619b3bcdfd9",
+    "video_bytes": 22180,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8213
+  },
+  {
+    "index": 61,
+    "gloss": "없다",
+    "video": "labels/061_없다.mp4",
+    "source_sample_id": "NIA_SL_SEN0145_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "90d27bf1eced176460c3cfa4651d15fae5d0cb580c8d18eb06122948c5d0d9ec",
+    "source_label_sha256": "77c67c2fb9e4a3ec27cb9d8a2d8fc19e69b3d59775550f7d48d6b9a62aad95e2",
+    "annotation_start_sec": 1.798,
+    "annotation_end_sec": 3.043,
+    "clip_start_sec": 1.6480000000000001,
+    "clip_end_sec": 3.193,
+    "source_training_record_indices": [
+      244,
+      245,
+      246
+    ],
+    "source_used_draw_count": 12,
+    "video_sha256": "3bfa950e2e56f7ba0c7c41f355a80261bb8dee327f4bbabb6c954d7fc67b0334",
+    "video_bytes": 15224,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 6316
+  },
+  {
+    "index": 62,
+    "gloss": "에어컨",
+    "video": "labels/062_에어컨.mp4",
+    "source_sample_id": "NIA_SL_SEN0905_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "a0386979ce7309fe30a8fe58b3feb7b6ebe9cdf46c96d6b76d48334cecb213ab",
+    "source_label_sha256": "e6cc29cc341a69d4cd7ea8515005effce01c17ef750e2068e29632d9826cfd34",
+    "annotation_start_sec": 1.948,
+    "annotation_end_sec": 4.081,
+    "clip_start_sec": 1.798,
+    "clip_end_sec": 4.231000000000001,
+    "source_training_record_indices": [
+      4114,
+      4115,
+      4116
+    ],
+    "source_used_draw_count": 15,
+    "video_sha256": "dcf05862826ad73e4dd8483cc204a65ffe6d5cecc60af86e3c9e0da6fbfd5495",
+    "video_bytes": 31324,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 20252
+  },
+  {
+    "index": 63,
+    "gloss": "여기",
+    "video": "labels/063_여기.mp4",
+    "source_sample_id": "NIA_SL_SEN1741_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "40edfc53b3f4870bd7bd493c85ac5ecec0031f97b313bdf6b753b4509a72557a",
+    "source_label_sha256": "0b4b8ed96ae783bfe0b0873935b811c5749b3d7823033de78f2698d5194a6307",
+    "annotation_start_sec": 3.887,
+    "annotation_end_sec": 5.498,
+    "clip_start_sec": 3.737,
+    "clip_end_sec": 5.648000000000001,
+    "source_training_record_indices": [
+      7969,
+      7970,
+      7971
+    ],
+    "source_used_draw_count": 11,
+    "video_sha256": "fa32d5d8a77a146b535ffcd584af8aa291e06d34a1529e3c81562101498d44c4",
+    "video_bytes": 21989,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 32329
+  },
+  {
+    "index": 64,
+    "gloss": "오른쪽",
+    "video": "labels/064_오른쪽.mp4",
+    "source_sample_id": "NIA_SL_WORD1343_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "7c1b8a5f871b6997a4339390e1111c38e0cba229e3fb3bb699cd131a2644c1f0",
+    "source_label_sha256": "2102cca3f391a48677902b360187175bd5ae56049bc5ac7686edb18ceca4b6ee",
+    "annotation_start_sec": 1.79,
+    "annotation_end_sec": 2.877,
+    "clip_start_sec": 1.6400000000000001,
+    "clip_end_sec": 3.0269999999999997,
+    "source_training_record_indices": [
+      126376,
+      126377,
+      126378
+    ],
+    "source_used_draw_count": 39,
+    "video_sha256": "d73ac5af9bf35db089291878c5b017c1414ac3578c51bd9a462cf363688066af",
+    "video_bytes": 18437,
+    "training_corpora": [
+      "word"
+    ],
+    "total_training_draws_containing_label": 2769
+  },
+  {
+    "index": 65,
+    "gloss": "오케이",
+    "video": "labels/065_오케이.mp4",
+    "source_sample_id": "NIA_SL_SEN0852_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "a9703651b8c9bad60647348261c512c703cda919fb1432f7369ef1014cd1e76b",
+    "source_label_sha256": "e6699e4a8d9448297c9a61387d33fa52120491ecdaba8d750512da6f594fba06",
+    "annotation_start_sec": 3.655,
+    "annotation_end_sec": 4.934,
+    "clip_start_sec": 3.505,
+    "clip_end_sec": 5.0840000000000005,
+    "source_training_record_indices": [
+      4039,
+      4040,
+      4041
+    ],
+    "source_used_draw_count": 8,
+    "video_sha256": "5b70d27885544562164f28481fe8cc4004d23b2fc5d195a86b5bd6f723194f1d",
+    "video_bytes": 21152,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 11696
+  },
+  {
+    "index": 66,
+    "gloss": "왼쪽",
+    "video": "labels/066_왼쪽.mp4",
+    "source_sample_id": "NIA_SL_WORD1342_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "532f901786319b0d68b1e04a571254ca6463de342a736e1bad4554457a726591",
+    "source_label_sha256": "3a6d1226a412e2ca0c929549c5d48cc4df57ac70725768780b193efef494e5dd",
+    "annotation_start_sec": 1.736,
+    "annotation_end_sec": 2.737,
+    "clip_start_sec": 1.586,
+    "clip_end_sec": 2.887,
+    "source_training_record_indices": [
+      126361,
+      126362,
+      126363
+    ],
+    "source_used_draw_count": 51,
+    "video_sha256": "5bd8ec39bf441eb01e9f83a0f67b069241c99c53d9a01adb436d6bd5cda9ba98",
+    "video_bytes": 17718,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3676
+  },
+  {
+    "index": 67,
+    "gloss": "우회전",
+    "video": "labels/067_우회전.mp4",
+    "source_sample_id": "NIA_SL_SEN0220_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "2df08a86ade33c255fda5b74cc98eece37fb82bd8a8cbc6576a35f24d1a6fc2b",
+    "source_label_sha256": "62b692940013cc8e052f4e8c41e3cec19dd99dea948c61781c7a93e6ebf9fc55",
+    "annotation_start_sec": 3.591,
+    "annotation_end_sec": 5.08,
+    "clip_start_sec": 3.4410000000000003,
+    "clip_end_sec": 5.23,
+    "source_training_record_indices": [
+      424,
+      425,
+      426
+    ],
+    "source_used_draw_count": 9,
+    "video_sha256": "89005e9f61f5ce1c332ede07355b067e7feefefe9c07610cab56a7b5baeb491e",
+    "video_bytes": 21851,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 21451
+  },
+  {
+    "index": 68,
+    "gloss": "은행",
+    "video": "labels/068_은행.mp4",
+    "source_sample_id": "NIA_SL_SEN1741_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "40edfc53b3f4870bd7bd493c85ac5ecec0031f97b313bdf6b753b4509a72557a",
+    "source_label_sha256": "0b4b8ed96ae783bfe0b0873935b811c5749b3d7823033de78f2698d5194a6307",
+    "annotation_start_sec": 1.846,
+    "annotation_end_sec": 2.802,
+    "clip_start_sec": 1.6960000000000002,
+    "clip_end_sec": 2.952,
+    "source_training_record_indices": [
+      7969,
+      7970,
+      7971
+    ],
+    "source_used_draw_count": 11,
+    "video_sha256": "17b8687b69905da3d3b04d7d584a96d96b56ca4ee97df6fa0c471d3880edd597",
+    "video_bytes": 18685,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 20332
+  },
+  {
+    "index": 69,
+    "gloss": "의사",
+    "video": "labels/069_의사.mp4",
+    "source_sample_id": "NIA_SL_WORD0163_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "14af3e24c6ba262b7a22b10b956e5b75446c8fdd2428a72553086840c739a5ad",
+    "source_label_sha256": "6a0c3807e2dbbddd621413c6f0506d8abd6f70519a46cf84fc904f9aac30c828",
+    "annotation_start_sec": 1.9,
+    "annotation_end_sec": 3.379,
+    "clip_start_sec": 1.75,
+    "clip_end_sec": 3.529,
+    "source_training_record_indices": [
+      125896,
+      125897,
+      125898
+    ],
+    "source_used_draw_count": 41,
+    "video_sha256": "b251339bdf9c5403b248b7d99b227485a7719e44c137428eeac44f0fff0cffbf",
+    "video_bytes": 25831,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 5081
+  },
+  {
+    "index": 70,
+    "gloss": "잃어버리다",
+    "video": "labels/070_잃어버리다.mp4",
+    "source_sample_id": "NIA_SL_SEN1824_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0960c03f884f5905569a74a66b804315a4402561e0fdfac250a541f0202c50b1",
+    "source_label_sha256": "53b4ac3158fcffa392ef49f1814d32dbd02e42dec4e0a2d7a2dc16cf91446d15",
+    "annotation_start_sec": 2.675,
+    "annotation_end_sec": 3.784,
+    "clip_start_sec": 2.525,
+    "clip_end_sec": 3.9339999999999997,
+    "source_training_record_indices": [
+      8239,
+      8240,
+      8241
+    ],
+    "source_used_draw_count": 5,
+    "video_sha256": "93e0f6c0bf9631b886bec8b599cbeba324f4003a44da844d378d8fd6a2a2410f",
+    "video_bytes": 18425,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 6132
+  },
+  {
+    "index": 71,
+    "gloss": "임신",
+    "video": "labels/071_임신.mp4",
+    "source_sample_id": "NIA_SL_WORD1276_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "a2c635b13beec98fdc8034e91bd5ceb660ce413f4d4a1e8cde79c8a174010114",
+    "source_label_sha256": "12d77d758cf75f67399c7ad00db86f70ebde903ed22ad0e7f2ec5b228f847c35",
+    "annotation_start_sec": 2.326,
+    "annotation_end_sec": 3.495,
+    "clip_start_sec": 2.176,
+    "clip_end_sec": 3.645,
+    "source_training_record_indices": [
+      126316,
+      126317,
+      126318
+    ],
+    "source_used_draw_count": 49,
+    "video_sha256": "95e831249a3a79867819312e558a94d4da02d465e4f876221156737bef5a67f6",
+    "video_bytes": 18736,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3555
+  },
+  {
+    "index": 72,
+    "gloss": "입",
+    "video": "labels/072_입.mp4",
+    "source_sample_id": "NIA_SL_WORD1279_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "49c487ce3bfaf231a32ae87d70f71656ac26599e0f81c5a6fedf5395623c38e4",
+    "source_label_sha256": "78ac02b5cd339c145818226a290775d8d31d3670843bf0aa75a77d18bdaa7390",
+    "annotation_start_sec": 1.787,
+    "annotation_end_sec": 2.94,
+    "clip_start_sec": 1.637,
+    "clip_end_sec": 3.09,
+    "source_training_record_indices": [
+      126331,
+      126332,
+      126333
+    ],
+    "source_used_draw_count": 38,
+    "video_sha256": "1a1a7abd77d0958e19911e626cb140b36840e47419aca140e7659297a22c6d36",
+    "video_bytes": 17255,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 9177
+  },
+  {
+    "index": 73,
+    "gloss": "입원",
+    "video": "labels/073_입원.mp4",
+    "source_sample_id": "NIA_SL_WORD0060_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "61243c62fdd1aa5f62c069483ece597c41564ae68e2f1c7d10a510305d5f5865",
+    "source_label_sha256": "d5f6a34de836ea42df868c7b329df1f720713e3c1387d6e57183270a3174fbd7",
+    "annotation_start_sec": 1.651,
+    "annotation_end_sec": 3.415,
+    "clip_start_sec": 1.5010000000000001,
+    "clip_end_sec": 3.565,
+    "source_training_record_indices": [
+      125836,
+      125837,
+      125838
+    ],
+    "source_used_draw_count": 35,
+    "video_sha256": "2c0bf64e48ba76bb3ed14ed9b46cef2c93f74f49a59ccb2c42cffe5d8187b474",
+    "video_bytes": 30441,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8240
+  },
+  {
+    "index": 74,
+    "gloss": "자판기",
+    "video": "labels/074_자판기.mp4",
+    "source_sample_id": "NIA_SL_SEN1129_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "39dbf9bdc5dadb38862c9309413c8f75023c3fde84ce2ec3167a9c9022634070",
+    "source_label_sha256": "96d093b3c6291fe4f2c62d32e5dfecd1775608171030d76486fd85848037f78e",
+    "annotation_start_sec": 2.036,
+    "annotation_end_sec": 3.614,
+    "clip_start_sec": 1.8860000000000001,
+    "clip_end_sec": 3.764,
+    "source_training_record_indices": [
+      4894,
+      4895,
+      4896
+    ],
+    "source_used_draw_count": 16,
+    "video_sha256": "0b7e98496b5fa2966875f2bb0710aa99edaab2e5e35ba27e0cd39f500fc32004",
+    "video_bytes": 26160,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 13320
+  },
+  {
+    "index": 75,
+    "gloss": "잘",
+    "video": "labels/075_잘.mp4",
+    "source_sample_id": "NIA_SL_SEN1162_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "2103ae34e0f9da41d10282de3f052f65755f69c36020fc59fd36aa75cf4c9389",
+    "source_label_sha256": "0ee6fe0127fb5ed10f3b631c1d97c4ff09fb8423a030f1f49e8c7d4bb42e3cbd",
+    "annotation_start_sec": 3.879,
+    "annotation_end_sec": 4.42,
+    "clip_start_sec": 3.729,
+    "clip_end_sec": 4.57,
+    "source_training_record_indices": [
+      5269,
+      5270,
+      5271
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "15e420057b23e3fcb14b9467664ceb983cbbef69a5d1ccdbc4151af195abd199",
+    "video_bytes": 18754,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 14261
+  },
+  {
+    "index": 76,
+    "gloss": "저기",
+    "video": "labels/076_저기.mp4",
+    "source_sample_id": "NIA_SL_SEN0707_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0bebb6d4f13ed4f78b83e4e8fd6355113d8c23a0683bd00e6e1e6537cb7f30f5",
+    "source_label_sha256": "410b3160108965cf337dd76261f1462f97df72ffc6583a842f5d669d7eef7f4c",
+    "annotation_start_sec": 2.827,
+    "annotation_end_sec": 4.123,
+    "clip_start_sec": 2.677,
+    "clip_end_sec": 4.273000000000001,
+    "source_training_record_indices": [
+      2464,
+      2465
+    ],
+    "source_used_draw_count": 5,
+    "video_sha256": "c2721ac0c81b624bdbd392685299d2f5195778938c4f8cb6723d054799745c6a",
+    "video_bytes": 19189,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 82290
+  },
+  {
+    "index": 77,
+    "gloss": "전",
+    "video": "labels/077_전.mp4",
+    "source_sample_id": "NIA_SL_SEN0439_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "d3933eafa549b8e5a5a96987d8f918effb16a4c06460ee061533ebc62dab93a5",
+    "source_label_sha256": "ee3d5983cf12c4acb4e177746246daf8a43d0566e326101f5cbf086fd3e3d4a4",
+    "annotation_start_sec": 2.89,
+    "annotation_end_sec": 3.797,
+    "clip_start_sec": 2.74,
+    "clip_end_sec": 3.947,
+    "source_training_record_indices": [
+      1069,
+      1070,
+      1071
+    ],
+    "source_used_draw_count": 16,
+    "video_sha256": "3b3a8af9e7b5e100952b2fddd37f8ec383830d02a3d1809b0320ff420a88184d",
+    "video_bytes": 22859,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 60587
+  },
+  {
+    "index": 78,
+    "gloss": "제발",
+    "video": "labels/078_제발.mp4",
+    "source_sample_id": "NIA_SL_WORD2569_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "2d4b5df90c839854267c78f8cae2457e5658348238a9dde90dfe7631d66c55fe",
+    "source_label_sha256": "f4f7c6eec58609f7893178e02d9462bd0a0682a2b184e4c351b6a7abab7053b0",
+    "annotation_start_sec": 1.586,
+    "annotation_end_sec": 3.427,
+    "clip_start_sec": 1.4360000000000002,
+    "clip_end_sec": 3.577,
+    "source_training_record_indices": [
+      126676,
+      126677,
+      126678
+    ],
+    "source_used_draw_count": 18,
+    "video_sha256": "dfc50eb8a2688b54bb82571a0dbe13d9a4012b18b78c651b10bc1da37dd51ac5",
+    "video_bytes": 29678,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 13595
+  },
+  {
+    "index": 79,
+    "gloss": "좌회전",
+    "video": "labels/079_좌회전.mp4",
+    "source_sample_id": "NIA_SL_SEN0552_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "e3ef32c93bdc21b8153fca4a8eb11c657c27a6663c11a0572e9770c2838a8c22",
+    "source_label_sha256": "d494968254784d65d81965d649d132a49ad737d44ef50b827f7f9eb84b78a686",
+    "annotation_start_sec": 1.097,
+    "annotation_end_sec": 2.227,
+    "clip_start_sec": 0.947,
+    "clip_end_sec": 2.377,
+    "source_training_record_indices": [
+      1519,
+      1520,
+      1521
+    ],
+    "source_used_draw_count": 5,
+    "video_sha256": "0be644e85df9378893bcccc2fdca207d29c0649985a8068a94f424e7cda6a492",
+    "video_bytes": 20198,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 19994
+  },
+  {
+    "index": 80,
+    "gloss": "중독",
+    "video": "labels/080_중독.mp4",
+    "source_sample_id": "NIA_SL_WORD2007_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "2411c57e1a89d1e687ccccb9662301b4660d8f68d65ec5fd9bb3e5fa9b6a9757",
+    "source_label_sha256": "3de50b005b63d4bec6e95386927532cb6dc8da864901a2a7aa0785d34098b825",
+    "annotation_start_sec": 2.043,
+    "annotation_end_sec": 4.383,
+    "clip_start_sec": 1.8930000000000002,
+    "clip_end_sec": 4.533,
+    "source_training_record_indices": [
+      126556,
+      126557,
+      126558
+    ],
+    "source_used_draw_count": 17,
+    "video_sha256": "85a16b0e5cf2d5e48e302e92c152e9e750e536556fa1e6221d58da750c7303fb",
+    "video_bytes": 34482,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 4155
+  },
+  {
+    "index": 81,
+    "gloss": "지하철",
+    "video": "labels/081_지하철.mp4",
+    "source_sample_id": "NIA_SL_SEN0089_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "9a69067c391a8288535da43f8ece4abe7fd67e3ec28813b467a7f0deeb7c2d26",
+    "source_label_sha256": "f04cc8904ed0ef85dab741f598a3b1af97290fb4773da01cd52550b8578b746a",
+    "annotation_start_sec": 4.453,
+    "annotation_end_sec": 5.648,
+    "clip_start_sec": 4.303,
+    "clip_end_sec": 5.798,
+    "source_training_record_indices": [
+      94,
+      95,
+      96
+    ],
+    "source_used_draw_count": 7,
+    "video_sha256": "29c79dba03ed6d50380efad80a609ac374047fb5159e8de867258eab92d91a68",
+    "video_bytes": 18474,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 22222
+  },
+  {
+    "index": 82,
+    "gloss": "찔리다",
+    "video": "labels/082_찔리다.mp4",
+    "source_sample_id": "NIA_SL_WORD2481_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "fd57e799d54eee7fca46f376ba0645d1490ed1642ecd59a06612055f3cb450a5",
+    "source_label_sha256": "17ce3c000387758946b51e3b4a4b5cd0743ea051779b739e5fb7b86b5c7c55e0",
+    "annotation_start_sec": 1.213,
+    "annotation_end_sec": 1.998,
+    "clip_start_sec": 1.0630000000000002,
+    "clip_end_sec": 2.148,
+    "source_training_record_indices": [
+      126631,
+      126632,
+      126633
+    ],
+    "source_used_draw_count": 37,
+    "video_sha256": "7ca6f062d37eb91faaac1086e556f9663fc93faa1be6f5f5fa95ec080d45afe1",
+    "video_bytes": 18091,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 19792
+  },
+  {
+    "index": 83,
+    "gloss": "차내리다",
+    "video": "labels/083_차내리다.mp4",
+    "source_sample_id": "NIA_SL_SEN1634_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "404bcf1d66563b9b812b5b033ff8e3cb655dcdaf9eeeb19d156abcdad6608050",
+    "source_label_sha256": "728eca071aba5b0dc040151dc0cf8674a1bb75be01a7383375a0773cb772a67f",
+    "annotation_start_sec": 4.273,
+    "annotation_end_sec": 6.206,
+    "clip_start_sec": 4.122999999999999,
+    "clip_end_sec": 6.356000000000001,
+    "source_training_record_indices": [
+      7264,
+      7265,
+      7266
+    ],
+    "source_used_draw_count": 13,
+    "video_sha256": "0c9de9cc99d24bef107ccf2e96f0aa098333d259546c2b34780ff02467d34a36",
+    "video_bytes": 27289,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 116145
+  },
+  {
+    "index": 84,
+    "gloss": "찾다",
+    "video": "labels/084_찾다.mp4",
+    "source_sample_id": "NIA_SL_SEN0392_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "8db0a65b54a1869d88e3c6d521bfde82eeb814863162a6e2077f163d2d8dd567",
+    "source_label_sha256": "39d0a3fd0b1ad380e5da6a5a7ca1f2fbf6719de35a7ccb816ad6e1a77c5c0519",
+    "annotation_start_sec": 3.046,
+    "annotation_end_sec": 3.717,
+    "clip_start_sec": 2.896,
+    "clip_end_sec": 3.867,
+    "source_training_record_indices": [
+      679,
+      680,
+      681
+    ],
+    "source_used_draw_count": 14,
+    "video_sha256": "e3965d14db9f2f536a2e559a9995978cf749e0914a1d236a3c5261b343135507",
+    "video_bytes": 19286,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 2268
+  },
+  {
+    "index": 85,
+    "gloss": "체온",
+    "video": "labels/085_체온.mp4",
+    "source_sample_id": "NIA_SL_WORD2573_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "aba4c0ea63081471b0b76ca4b1620b3ac1d55c946b5939c0dcfa013c583926a8",
+    "source_label_sha256": "5f961c0ebe957fd4e1e0a4e4cf509e7411de88d85478272d42cdaf4770d2a84e",
+    "annotation_start_sec": 1.387,
+    "annotation_end_sec": 4.656,
+    "clip_start_sec": 1.237,
+    "clip_end_sec": 4.806,
+    "source_training_record_indices": [
+      126691,
+      126692,
+      126693
+    ],
+    "source_used_draw_count": 31,
+    "video_sha256": "2033d6c6e12165a4533f452709c94b40c81a1e734ccc4161bfa41f26ffd15edd",
+    "video_bytes": 54012,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 2995
+  },
+  {
+    "index": 86,
+    "gloss": "치료",
+    "video": "labels/086_치료.mp4",
+    "source_sample_id": "NIA_SL_WORD0064_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "2d3f5938b45f7ed3b38a583479fbc4e40d3e9960d7cf115db2c60ba67940c162",
+    "source_label_sha256": "9a7f6cde93bc7d253779cee4ad18e62d9bc3be668c221795ecdfb1b40f37e382",
+    "annotation_start_sec": 1.429,
+    "annotation_end_sec": 3.193,
+    "clip_start_sec": 1.2790000000000001,
+    "clip_end_sec": 3.343,
+    "source_training_record_indices": [
+      125851,
+      125852,
+      125853
+    ],
+    "source_used_draw_count": 41,
+    "video_sha256": "6745336ef18cc269a620c251a7675e39c2ebaffec817dd1d909696802ee3a59e",
+    "video_bytes": 34620,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8611
+  },
+  {
+    "index": 87,
+    "gloss": "카드",
+    "video": "labels/087_카드.mp4",
+    "source_sample_id": "NIA_SL_SEN0570_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "5fa1a9f0a3900e063053aff54b596af735dd7488d4725400129d0e4cb87fc58d",
+    "source_label_sha256": "9ba0c6e291355ac5364254f5bc731fc836250dedd89e963cb8f8757c9d649964",
+    "annotation_start_sec": 1.308,
+    "annotation_end_sec": 2.845,
+    "clip_start_sec": 1.1580000000000001,
+    "clip_end_sec": 2.995,
+    "source_training_record_indices": [
+      1684,
+      1685,
+      1686
+    ],
+    "source_used_draw_count": 10,
+    "video_sha256": "55ee3e54866cd168873fec82793f29ec5ce04c839eb9babae1e46e239cf0152e",
+    "video_bytes": 19875,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 28543
+  },
+  {
+    "index": 88,
+    "gloss": "택시",
+    "video": "labels/088_택시.mp4",
+    "source_sample_id": "NIA_SL_SEN1233_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "1093e81c28a2943fb11c40d147621e6bf8ad5e8ab581d864f3e77bdf50057c60",
+    "source_label_sha256": "11f79a04ae2b4c4479b5f08dc527b9ac5fac21c84c923ab1026ba9797cac8eb0",
+    "annotation_start_sec": 2.008,
+    "annotation_end_sec": 2.98,
+    "clip_start_sec": 1.858,
+    "clip_end_sec": 3.13,
+    "source_training_record_indices": [
+      5974,
+      5975,
+      5976
+    ],
+    "source_used_draw_count": 8,
+    "video_sha256": "62177e7388f0a6a9538483d5acb8ef1602e5453bffd5c9d39e7766158c7e70b0",
+    "video_bytes": 15395,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 14902
+  },
+  {
+    "index": 89,
+    "gloss": "통역사",
+    "video": "labels/089_통역사.mp4",
+    "source_sample_id": "NIA_SL_WORD0174_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "da0ccdac11dc394a54d9b105b714b3258ec5fa63e84b66efc90c9fe31178aa2b",
+    "source_label_sha256": "adb7e6427a485d557580bebf74f9a6c447a3e5ad2257398c7a4116650bd4795a",
+    "annotation_start_sec": 1.178,
+    "annotation_end_sec": 2.562,
+    "clip_start_sec": 1.028,
+    "clip_end_sec": 2.7119999999999997,
+    "source_training_record_indices": [
+      125911,
+      125912,
+      125913
+    ],
+    "source_used_draw_count": 25,
+    "video_sha256": "f8fab2ef6dd59493f8fd8c9823420104919b476cadcb25fdd5e002c368f9d370",
+    "video_bytes": 27238,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 8169
+  },
+  {
+    "index": 90,
+    "gloss": "통증",
+    "video": "labels/090_통증.mp4",
+    "source_sample_id": "NIA_SL_WORD0689_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "b56190a7540594ac4b76d4118c27bf2b1be9c11623d632706be93a1d599543c6",
+    "source_label_sha256": "56ebff034a0b8a1a6bab8c0b83700284d48eaf1584448959ffa50873001f1879",
+    "annotation_start_sec": 1.706,
+    "annotation_end_sec": 3.272,
+    "clip_start_sec": 1.556,
+    "clip_end_sec": 3.4219999999999997,
+    "source_training_record_indices": [
+      126046,
+      126047,
+      126048
+    ],
+    "source_used_draw_count": 39,
+    "video_sha256": "b423d8228711d5539f82f49d5d2c972a0ca5d8386cfa2541f1fd1e5dd27942c5",
+    "video_bytes": 25550,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 9438
+  },
+  {
+    "index": 91,
+    "gloss": "팔",
+    "video": "labels/091_팔.mp4",
+    "source_sample_id": "NIA_SL_WORD1147_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "b61f7c84e3f3ef7d44a05519d82b26103ca337a6511c36a2a29da8440f77e2c3",
+    "source_label_sha256": "377d0fb281fdd7bcb08490fe0fc70dd71a4d076577e21fb59ce6ed7539e099aa",
+    "annotation_start_sec": 1.709,
+    "annotation_end_sec": 2.666,
+    "clip_start_sec": 1.5590000000000002,
+    "clip_end_sec": 2.816,
+    "source_training_record_indices": [
+      126166,
+      126167,
+      126168
+    ],
+    "source_used_draw_count": 38,
+    "video_sha256": "264d06fe9c445465e370ac2a2f3fb42fa31c0be73c693c94b0f434540d18ccd0",
+    "video_bytes": 16849,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 3517
+  },
+  {
+    "index": 92,
+    "gloss": "학교",
+    "video": "labels/092_학교.mp4",
+    "source_sample_id": "NIA_SL_SEN0703_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "13266129085fd2023024df87f1bca897c841ccb22fb5b0bae631e4bcc37e9e83",
+    "source_label_sha256": "a5d8d227e51bf955f21bd1ae05f88a374d09a4a2e415571c24ce1347c541f080",
+    "annotation_start_sec": 1.163,
+    "annotation_end_sec": 1.768,
+    "clip_start_sec": 1.0130000000000001,
+    "clip_end_sec": 1.918,
+    "source_training_record_indices": [
+      2449,
+      2450,
+      2451
+    ],
+    "source_used_draw_count": 15,
+    "video_sha256": "8d0ab2d918a670e29cd10baaa34e5bc4d9084925e8afb4174334bf6eb3697ec2",
+    "video_bytes": 21656,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 9356
+  },
+  {
+    "index": 93,
+    "gloss": "혈액형",
+    "video": "labels/093_혈액형.mp4",
+    "source_sample_id": "NIA_SL_WORD0612_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "785b73151b53899898bc8630a919ca345ca5ec00b8430e6b0ce3637745652b42",
+    "source_label_sha256": "8868e749461b4685373e7998d7dc6ae1f7644e57f5fa714ff18b2da488cda37e",
+    "annotation_start_sec": 1.986,
+    "annotation_end_sec": 3.489,
+    "clip_start_sec": 1.836,
+    "clip_end_sec": 3.639,
+    "source_training_record_indices": [
+      126016,
+      126017,
+      126018
+    ],
+    "source_used_draw_count": 36,
+    "video_sha256": "5ab7552801601d6572174efa98ef65661334721c71fb15a4e85e71c2d48901c1",
+    "video_bytes": 24078,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 2886
+  },
+  {
+    "index": 94,
+    "gloss": "화상",
+    "video": "labels/094_화상.mp4",
+    "source_sample_id": "NIA_SL_WORD0071_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "85ec99f430b73a91cf95b0af8b7dfe498182e10a14a08bfab956108b3c23355e",
+    "source_label_sha256": "74390013665946e4bd3d7387c3a8a50c9711c2f429d06cd475bcb05705ecdded",
+    "annotation_start_sec": 1.401,
+    "annotation_end_sec": 3.791,
+    "clip_start_sec": 1.2510000000000001,
+    "clip_end_sec": 3.941,
+    "source_training_record_indices": [
+      125866,
+      125867,
+      125868
+    ],
+    "source_used_draw_count": 47,
+    "video_sha256": "a74f2399ab9d7df0a635c148c3b7e7bb4e151b7e45b7b6e5936d9b62e17bb266",
+    "video_bytes": 53066,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 11465
+  },
+  {
+    "index": 95,
+    "gloss": "확인",
+    "video": "labels/095_확인.mp4",
+    "source_sample_id": "NIA_SL_SEN0193_REAL01_F",
+    "source_corpus": "sentence",
+    "video_kind": "annotated_sentence_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "0683e36fb9e4047b0371af5269e6b886094b12aa3b5c1a1d88257d6314994df5",
+    "source_label_sha256": "2863cd50ba8e83091ba2924096420835691385b1684566a7c3a70b90b10e2bab",
+    "annotation_start_sec": 1.646,
+    "annotation_end_sec": 3.166,
+    "clip_start_sec": 1.496,
+    "clip_end_sec": 3.316,
+    "source_training_record_indices": [
+      334,
+      335,
+      336
+    ],
+    "source_used_draw_count": 15,
+    "video_sha256": "559fd0b5419d6221df59d695f707e48407fe2b4e06e1799fa636c6f85216d88a",
+    "video_bytes": 20392,
+    "training_corpora": [
+      "sentence"
+    ],
+    "total_training_draws_containing_label": 19249
+  },
+  {
+    "index": 96,
+    "gloss": "환자",
+    "video": "labels/096_환자.mp4",
+    "source_sample_id": "NIA_SL_WORD1576_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "3a09cd0a68fc5f39772de382c74bf49e9d7e54eec39af1d1beaa678e6d8b5a42",
+    "source_label_sha256": "929cc288c0726b0624c6d1073ded5ae939dbfdab0714d670eae20aac4171a804",
+    "annotation_start_sec": 1.683,
+    "annotation_end_sec": 3.266,
+    "clip_start_sec": 1.5330000000000001,
+    "clip_end_sec": 3.416,
+    "source_training_record_indices": [
+      126526,
+      126527,
+      126528
+    ],
+    "source_used_draw_count": 43,
+    "video_sha256": "e4d75ed569fc1ceed621165175aa40d1b05157093a41988b7cd9d0832fa7d954",
+    "video_bytes": 30363,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 2901
+  },
+  {
+    "index": 97,
+    "gloss": "회복",
+    "video": "labels/097_회복.mp4",
+    "source_sample_id": "NIA_SL_WORD0057_REAL01_F",
+    "source_corpus": "word",
+    "video_kind": "isolated_word_source_segment",
+    "signer_id": "REAL01",
+    "angle": "F",
+    "source_sha256": "12086ed62422aa7850ee71b20d74046a96312682686ebecfcb20d0414bab411a",
+    "source_label_sha256": "e5f1000b223590d13aa49bd7b06687923d513597798d58e23985cad6190ca06a",
+    "annotation_start_sec": 1.296,
+    "annotation_end_sec": 2.904,
+    "clip_start_sec": 1.1460000000000001,
+    "clip_end_sec": 3.054,
+    "source_training_record_indices": [
+      125821,
+      125822,
+      125823
+    ],
+    "source_used_draw_count": 23,
+    "video_sha256": "4a13355b86e2f57eeeea0045063bddf3c21931f7bda681db1a5d37f7f3b0bb87",
+    "video_bytes": 33058,
+    "training_corpora": [
+      "compositional",
+      "word"
+    ],
+    "total_training_draws_containing_label": 5204
+  }
+]

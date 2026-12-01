@@ -1,0 +1,101 @@
+id,glosses,korean_guide,kind,source,signer_id,angle,sample_id,selected_record_index,preview,keypoints,model_input
+D001,눈 → 아프다,눈이 아파요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-9292be4077482b89_F_M4_hermite,142627,demo/D001.mp4,keypoints/D001.npz,model_inputs/D001.npz
+D002,눈 → 나빠지다,눈 상태가 나빠졌어요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-568687d303704e0a_F_M4_hermite,141399,demo/D002.mp4,keypoints/D002.npz,model_inputs/D002.npz
+D003,눈 → 괜찮다,눈은 괜찮아요.,compositional_training_keypoints,rtmw,REAL16,U,cmp1-7d6c3cbc17c55462_U_M4_hermite,140929,demo/D003.mp4,keypoints/D003.npz,model_inputs/D003.npz
+D004,머리 → 통증,머리에 통증이 있어요.,compositional_training_keypoints,rtmw,REAL04,D,cmp1-837612af1513e460_D_M4_hermite,142155,demo/D004.mp4,keypoints/D004.npz,model_inputs/D004.npz
+D005,머리 → 붓다,머리가 부었어요.,compositional_training_keypoints,rtmw,REAL05,D,cmp1-5b1cc1fee794d236_D_M4_hermite,142479,demo/D005.mp4,keypoints/D005.npz,model_inputs/D005.npz
+D006,머리 → 괜찮다,머리는 괜찮아요.,compositional_training_keypoints,dwpose,REAL07,R,cmp1-f76ec7cc70dd5fcf_R_M4_hermite,139324,demo/D006.mp4,keypoints/D006.npz,model_inputs/D006.npz
+D007,목 → 화상,목에 화상을 입었어요.,compositional_training_keypoints,rtmw,REAL05,D,cmp1-a4df3538e1423476_D_M4_hermite,140808,demo/D007.mp4,keypoints/D007.npz,model_inputs/D007.npz
+D008,목 → 나빠지다,목 상태가 나빠졌어요.,compositional_training_keypoints,rtmw,REAL10,F,cmp1-1d47566d70d7b896_F_M4_hermite,141538,demo/D008.mp4,keypoints/D008.npz,model_inputs/D008.npz
+D009,목 → 괜찮다,목은 괜찮아요.,compositional_training_keypoints,rtmw,REAL01,R,cmp1-c634e4b5f0d1697a_R_M4_hermite,141597,demo/D009.mp4,keypoints/D009.npz,model_inputs/D009.npz
+D010,회복 → 방법,회복 방법을 알고 싶어요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-74c9e661c9233b2b_F_M4_hermite,141928,demo/D010.mp4,keypoints/D010.npz,model_inputs/D010.npz
+D011,얼굴 → 괜찮다,얼굴은 괜찮아요.,compositional_training_keypoints,rtmw,REAL13,U,cmp1-002d572040be4ef2_U_M4_hermite,141678,demo/D011.mp4,keypoints/D011.npz,model_inputs/D011.npz
+D012,입 → 아프다,입이 아파요.,compositional_training_keypoints,rtmw,REAL14,F,cmp1-2fd1d490fdce25ae_F_M4_hermite,142295,demo/D012.mp4,keypoints/D012.npz,model_inputs/D012.npz
+D013,입 → 붓다,입이 부었어요.,compositional_training_keypoints,dwpose,REAL09,L,cmp1-e9b6ebf8ca53263e_L_M4_hermite,140413,demo/D013.mp4,keypoints/D013.npz,model_inputs/D013.npz
+D014,입 → 괜찮다,입은 괜찮아요.,compositional_training_keypoints,rtmw,REAL01,R,cmp1-e3fd5fca8cf23c8c_R_M4_hermite,141526,demo/D014.mp4,keypoints/D014.npz,model_inputs/D014.npz
+D015,팔 → 화상,팔에 화상을 입었어요.,compositional_training_keypoints,rtmw,REAL07,U,cmp1-a517968e452cac74_U_M4_hermite,141633,demo/D015.mp4,keypoints/D015.npz,model_inputs/D015.npz
+D016,팔 → 떨다,팔이 떨려요.,compositional_training_keypoints,rtmw,REAL10,R,cmp1-e0f0300769273369_R_M4_hermite,140996,demo/D016.mp4,keypoints/D016.npz,model_inputs/D016.npz
+D017,몸 → 떨다,몸이 떨려요.,compositional_training_keypoints,dwpose,REAL01,D,cmp1-93e4ade5329eb64d_D_M4_hermite,140724,demo/D017.mp4,keypoints/D017.npz,model_inputs/D017.npz
+D018,몸 → 괜찮다,몸은 괜찮아요.,compositional_training_keypoints,rtmw,REAL13,D,cmp1-8bd020a2f992d5af_D_M4_hermite,141043,demo/D018.mp4,keypoints/D018.npz,model_inputs/D018.npz
+D019,체온 → 알다,체온을 알고 있어요.,compositional_training_keypoints,rtmw,REAL03,U,cmp1-bdbc91bd159a0a40_U_M4_hermite,141105,demo/D019.mp4,keypoints/D019.npz,model_inputs/D019.npz
+D020,답답 → 숨차다,답답하고 숨이 차요.,compositional_training_keypoints,rtmw,REAL05,F,cmp1-6b44b0af83efede5_F_M4_hermite,142717,demo/D020.mp4,keypoints/D020.npz,model_inputs/D020.npz
+D021,숨차다 → 답답,숨이 차고 답답해요.,compositional_training_keypoints,rtmw,REAL10,F,cmp1-c502b6dbd5e6c060_F_M4_hermite,142685,demo/D021.mp4,keypoints/D021.npz,model_inputs/D021.npz
+D022,숨차다 → 쓰러지다,숨이 차서 쓰러졌어요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-48f3e2f2d6a5c575_F_M4_hermite,142266,demo/D022.mp4,keypoints/D022.npz,model_inputs/D022.npz
+D023,아프다 → 구급차,아파요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL14,U,cmp1-c00c7f969c745cca_U_M4_hermite,142377,demo/D023.mp4,keypoints/D023.npz,model_inputs/D023.npz
+D024,아프다 → 의사,아파요. 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL07,U,cmp1-221fa63d81bd5551_U_M4_hermite,142178,demo/D024.mp4,keypoints/D024.npz,model_inputs/D024.npz
+D025,아프다 → 통역사,아파요. 통역사가 필요해요.,compositional_training_keypoints,dwpose,REAL04,D,cmp1-5024d9898f6e9d20_D_M4_hermite,139605,demo/D025.mp4,keypoints/D025.npz,model_inputs/D025.npz
+D026,상처 → 구급차,상처가 있어요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL14,U,cmp1-e06d519df7ae2ce7_U_M4_hermite,140824,demo/D026.mp4,keypoints/D026.npz,model_inputs/D026.npz
+D027,상처 → 돕다,상처가 있어요. 도와주세요.,compositional_training_keypoints,rtmw,REAL13,L,cmp1-daaf487c15c629f3_L_M4_hermite,141363,demo/D027.mp4,keypoints/D027.npz,model_inputs/D027.npz
+D028,상처 → 아프다,상처가 아파요.,compositional_training_keypoints,rtmw,REAL05,L,cmp1-b44375705d4f2dfd_L_M4_hermite,141350,demo/D028.mp4,keypoints/D028.npz,model_inputs/D028.npz
+D029,상처 → 붓다,상처 부위가 부었어요.,compositional_training_keypoints,rtmw,REAL07,F,cmp1-340a533bd70eda3b_F_M4_hermite,141114,demo/D029.mp4,keypoints/D029.npz,model_inputs/D029.npz
+D030,상처 → 통증,상처 부위에 통증이 있어요.,compositional_training_keypoints,rtmw,REAL01,U,cmp1-404a2301eb216bb1_U_M4_hermite,142244,demo/D030.mp4,keypoints/D030.npz,model_inputs/D030.npz
+D031,화상 → 병원,화상을 입었어요. 병원이 필요해요.,compositional_training_keypoints,dwpose,REAL02,F,cmp1-71be90d862731b08_F_M4_hermite,139908,demo/D031.mp4,keypoints/D031.npz,model_inputs/D031.npz
+D032,화상 → 의사,화상을 입었어요. 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL16,U,cmp1-b023b385798f4443_U_M4_hermite,141772,demo/D032.mp4,keypoints/D032.npz,model_inputs/D032.npz
+D033,화상 → 구급차,화상을 입었어요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL10,F,cmp1-b323858babffe344_F_M4_hermite,142654,demo/D033.mp4,keypoints/D033.npz,model_inputs/D033.npz
+D034,화상 → 통증,화상 부위에 통증이 있어요.,compositional_training_keypoints,rtmw,REAL04,R,cmp1-d32fca5001e30316_R_M4_hermite,142255,demo/D034.mp4,keypoints/D034.npz,model_inputs/D034.npz
+D035,골절 → 병원,골절로 병원이 필요해요.,compositional_training_keypoints,rtmw,REAL07,F,cmp1-6d0cc1aedee8e13d_F_M4_hermite,141610,demo/D035.mp4,keypoints/D035.npz,model_inputs/D035.npz
+D036,골절 → 의사,골절로 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL16,U,cmp1-1746218da4a0f4f9_U_M4_hermite,141458,demo/D036.mp4,keypoints/D036.npz,model_inputs/D036.npz
+D037,쓰러지다 → 병원,쓰러졌어요. 병원이 필요해요.,compositional_training_keypoints,rtmw,REAL02,F,cmp1-4ae74c7d6fd7d55a_F_M4_hermite,142471,demo/D037.mp4,keypoints/D037.npz,model_inputs/D037.npz
+D038,쓰러지다 → 의사,쓰러졌어요. 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL16,U,cmp1-d17815766032b796_U_M4_hermite,142322,demo/D038.mp4,keypoints/D038.npz,model_inputs/D038.npz
+D039,두근거리다 → 돕다,두근거려요. 도와주세요.,compositional_training_keypoints,rtmw,REAL10,F,cmp1-50676d0669c62130_F_M4_hermite,142492,demo/D039.mp4,keypoints/D039.npz,model_inputs/D039.npz
+D040,두근거리다 → 병원,두근거려서 병원이 필요해요.,compositional_training_keypoints,rtmw,REAL15,U,cmp1-3119bc71e24c5e2d_U_M4_hermite,141090,demo/D040.mp4,keypoints/D040.npz,model_inputs/D040.npz
+D041,떨다 → 돕다,떨려요. 도와주세요.,compositional_training_keypoints,rtmw,REAL07,F,cmp1-48e678fc4072da88_F_M4_hermite,141290,demo/D041.mp4,keypoints/D041.npz,model_inputs/D041.npz
+D042,떨다 → 병원,떨려서 병원이 필요해요.,compositional_training_keypoints,rtmw,REAL07,F,cmp1-751ddcb132928b86_F_M4_hermite,141942,demo/D042.mp4,keypoints/D042.npz,model_inputs/D042.npz
+D043,입원 → 가능,입원이 가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL01,F,cmp1-2fc1cb1607e11750_F_M4_hermite,141957,demo/D043.mp4,keypoints/D043.npz,model_inputs/D043.npz
+D044,입원 → 불가능,입원이 불가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL05,D,cmp1-13d8fce03dc6669a_D_M4_hermite,142166,demo/D044.mp4,keypoints/D044.npz,model_inputs/D044.npz
+D045,치료 → 가능,치료가 가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL01,F,cmp1-02bdce72d6823660_F_M4_hermite,142130,demo/D045.mp4,keypoints/D045.npz,model_inputs/D045.npz
+D046,치료 → 불가능,치료가 불가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL05,F,cmp1-eacee41fb85fabf3_F_M4_hermite,142216,demo/D046.mp4,keypoints/D046.npz,model_inputs/D046.npz
+D047,혈액형 → 모르다,혈액형을 몰라요.,compositional_training_keypoints,rtmw,REAL14,F,cmp1-37ff5fdbf58a1dc8_F_M4_hermite,140840,demo/D047.mp4,keypoints/D047.npz,model_inputs/D047.npz
+D048,체온 → 모르다,체온을 몰라요.,compositional_training_keypoints,rtmw,REAL16,U,cmp1-de2159ca34e40f54_U_M4_hermite,141410,demo/D048.mp4,keypoints/D048.npz,model_inputs/D048.npz
+D049,듣다 → 불가능,들을 수 없어요.,compositional_training_keypoints,rtmw,REAL09,R,cmp1-7c5dc7a786eea246_R_M4_hermite,140916,demo/D049.mp4,keypoints/D049.npz,model_inputs/D049.npz
+D050,수어 → 불가능,수어를 할 수 없어요.,compositional_training_keypoints,rtmw,REAL12,U,cmp1-32bb915b552b2d46_U_M4_hermite,141981,demo/D050.mp4,keypoints/D050.npz,model_inputs/D050.npz
+D051,목 → 통증 → 간호사,목에 통증이 있어요. 간호사가 필요해요.,compositional_training_keypoints,dwpose,REAL15,D,cmp1-e61099317bc7dfa1_D_M4_hermite,140143,demo/D051.mp4,keypoints/D051.npz,model_inputs/D051.npz
+D052,목 → 통증 → 구급차,목에 통증이 있어요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL15,D,cmp1-9f462fa17109fcbd_D_M4_hermite,141220,demo/D052.mp4,keypoints/D052.npz,model_inputs/D052.npz
+D053,목 → 통증 → 치료,목에 통증이 있어 치료가 필요해요.,compositional_training_keypoints,dwpose,REAL15,F,cmp1-8bb890c78d444e4b_F_M4_hermite,140738,demo/D053.mp4,keypoints/D053.npz,model_inputs/D053.npz
+D054,왼쪽 → 몸 → 통증,몸 왼쪽에 통증이 있어요.,compositional_training_keypoints,rtmw,REAL13,U,cmp1-f28dc8baf2298eec_U_M4_hermite,141557,demo/D054.mp4,keypoints/D054.npz,model_inputs/D054.npz
+D055,머리 → 통증 → 간호사,머리에 통증이 있어요. 간호사가 필요해요.,compositional_training_keypoints,rtmw,REAL04,D,cmp1-3d362367b77fa687_D_M4_hermite,140979,demo/D055.mp4,keypoints/D055.npz,model_inputs/D055.npz
+D056,머리 → 붓다 → 구급차,머리가 부었어요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL05,D,cmp1-c36af645278238f7_D_M4_hermite,142351,demo/D056.mp4,keypoints/D056.npz,model_inputs/D056.npz
+D057,눈 → 붓다 → 간호사,눈이 부었어요. 간호사가 필요해요.,compositional_training_keypoints,rtmw,REAL04,D,cmp1-75bbf70c7a8aebb2_D_M4_hermite,141851,demo/D057.mp4,keypoints/D057.npz,model_inputs/D057.npz
+D058,눈 → 상처 → 구급차,눈에 상처가 있어요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL04,R,cmp1-accfae2bbdd676c2_R_M4_hermite,141877,demo/D058.mp4,keypoints/D058.npz,model_inputs/D058.npz
+D059,입 → 붓다 → 간호사,입이 부었어요. 간호사가 필요해요.,compositional_training_keypoints,rtmw,REAL04,D,cmp1-d8e75eaed0c12b28_D_M4_hermite,142310,demo/D059.mp4,keypoints/D059.npz,model_inputs/D059.npz
+D060,입 → 아프다 → 구급차,입이 아파요. 구급차가 필요해요.,compositional_training_keypoints,rtmw,REAL14,U,cmp1-71c38dd4657c4352_U_M4_hermite,142453,demo/D060.mp4,keypoints/D060.npz,model_inputs/D060.npz
+D061,몸 → 통증 → 치료,몸에 통증이 있어 치료가 필요해요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-9e688b98498f46fc_F_M4_hermite,142620,demo/D061.mp4,keypoints/D061.npz,model_inputs/D061.npz
+D062,몸 → 화상 → 병원,몸에 화상을 입어 병원이 필요해요.,compositional_training_keypoints,dwpose,REAL15,U,cmp1-098c32cddc708b1a_U_M4_hermite,139415,demo/D062.mp4,keypoints/D062.npz,model_inputs/D062.npz
+D063,몸 → 화상 → 입원,몸에 화상을 입어 입원이 필요해요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-975b57170fcc9758_F_M4_hermite,141632,demo/D063.mp4,keypoints/D063.npz,model_inputs/D063.npz
+D064,팔 → 화상 → 제발,팔에 화상을 입었어요. 제발 도와주세요.,compositional_training_keypoints,rtmw,REAL07,U,cmp1-d63cff1c982aa1f3_U_M4_hermite,141320,demo/D064.mp4,keypoints/D064.npz,model_inputs/D064.npz
+D065,혈액형 → 모르다 → 통역사,혈액형을 몰라요. 통역사가 필요해요.,compositional_training_keypoints,rtmw,REAL11,R,cmp1-8346ca0f0e79ebf0_R_M4_hermite,141534,demo/D065.mp4,keypoints/D065.npz,model_inputs/D065.npz
+D066,급하다 → 쓰러지다 → 병원,급해요. 쓰러져서 병원이 필요해요.,compositional_training_keypoints,dwpose,REAL07,U,cmp1-b30a03755f701feb_U_M4_hermite,140698,demo/D066.mp4,keypoints/D066.npz,model_inputs/D066.npz
+D067,급하다 → 떨다 → 의사,급해요. 떨려서 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL14,F,cmp1-85f5c9942c77e2a5_F_M4_hermite,141391,demo/D067.mp4,keypoints/D067.npz,model_inputs/D067.npz
+D068,급하다 → 두근거리다 → 병원,급해요. 두근거려서 병원이 필요해요.,compositional_training_keypoints,rtmw,REAL10,F,cmp1-55a139f5e102b82e_F_M4_hermite,141520,demo/D068.mp4,keypoints/D068.npz,model_inputs/D068.npz
+D069,감염병 → 나빠지다 → 의사,감염병 상태가 나빠져 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL15,F,cmp1-26da7d264312c451_F_M4_hermite,141494,demo/D069.mp4,keypoints/D069.npz,model_inputs/D069.npz
+D070,감염병 → 쓰러지다 → 입원,감염병으로 쓰러져 입원이 필요해요.,compositional_training_keypoints,rtmw,REAL14,U,cmp1-173563efe95f173e_U_M4_hermite,141120,demo/D070.mp4,keypoints/D070.npz,model_inputs/D070.npz
+D071,당뇨병 → 나빠지다 → 병원,당뇨병 상태가 나빠져 병원이 필요해요.,compositional_training_keypoints,dwpose,REAL02,F,cmp1-92b47f0e34b0cfd5_F_M4_hermite,140754,demo/D071.mp4,keypoints/D071.npz,model_inputs/D071.npz
+D072,당뇨병 → 나빠지다 → 의사,당뇨병 상태가 나빠져 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL11,U,cmp1-cb5f56088da353e2_U_M4_hermite,141038,demo/D072.mp4,keypoints/D072.npz,model_inputs/D072.npz
+D073,당뇨병 → 치료 → 가능,당뇨병 치료가 가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL01,F,cmp1-e4c38a01af03fad4_F_M4_hermite,141093,demo/D073.mp4,keypoints/D073.npz,model_inputs/D073.npz
+D074,중독 → 나빠지다 → 병원,중독 상태가 나빠져 병원이 필요해요.,compositional_training_keypoints,rtmw,REAL11,F,cmp1-d5e947454e77f66f_F_M4_hermite,141227,demo/D074.mp4,keypoints/D074.npz,model_inputs/D074.npz
+D075,중독 → 나빠지다 → 의사,중독 상태가 나빠져 의사가 필요해요.,compositional_training_keypoints,rtmw,REAL11,F,cmp1-c8ce66cc9a34e624_F_M4_hermite,141933,demo/D075.mp4,keypoints/D075.npz,model_inputs/D075.npz
+D076,중독 → 숨차다 → 치료,중독으로 숨이 차서 치료가 필요해요.,compositional_training_keypoints,rtmw,REAL15,U,cmp1-0acd3024a7186c70_U_M4_hermite,141064,demo/D076.mp4,keypoints/D076.npz,model_inputs/D076.npz
+D077,중독 → 입원 → 가능,중독 상태에서 입원이 가능하다는 표현이에요.,compositional_training_keypoints,dwpose,REAL01,U,cmp1-9741e33f103b3c15_U_M4_hermite,139257,demo/D077.mp4,keypoints/D077.npz,model_inputs/D077.npz
+D078,임신 → 치료 → 가능,임신 중 치료가 가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL05,F,cmp1-c30deae1184c412d_F_M4_hermite,142590,demo/D078.mp4,keypoints/D078.npz,model_inputs/D078.npz
+D079,환자 → 임신 → 입원,임신한 환자의 입원 표현이에요.,compositional_training_keypoints,rtmw,REAL16,F,cmp1-bd329a4587e0187b_F_M4_hermite,141145,demo/D079.mp4,keypoints/D079.npz,model_inputs/D079.npz
+D080,쓰러지다 → 의사 → 돕다,쓰러졌어요. 의사의 도움이 필요해요.,compositional_training_keypoints,rtmw,REAL05,F,cmp1-6559e69d3547acef_F_M4_hermite,142753,demo/D080.mp4,keypoints/D080.npz,model_inputs/D080.npz
+D081,쓰러지다 → 입원 → 어떻게,쓰러졌어요. 입원은 어떻게 하나요.,compositional_training_keypoints,rtmw,REAL07,F,cmp1-3787b8c072de5074_F_M4_hermite,141274,demo/D081.mp4,keypoints/D081.npz,model_inputs/D081.npz
+D082,쓰러지다 → 치료 → 어떻게,쓰러졌어요. 치료는 어떻게 하나요.,compositional_training_keypoints,rtmw,REAL05,F,cmp1-adfb5e0f17d40d17_F_M4_hermite,141073,demo/D082.mp4,keypoints/D082.npz,model_inputs/D082.npz
+D083,두근거리다 → 입원 → 가능,두근거리는 상태에서 입원이 가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL01,F,cmp1-a135261b9ead41a9_F_M4_hermite,142138,demo/D083.mp4,keypoints/D083.npz,model_inputs/D083.npz
+D084,떨다 → 치료 → 가능,떨리는 증상의 치료가 가능하다는 표현이에요.,compositional_training_keypoints,rtmw,REAL07,U,cmp1-d2815c2cb0a70681_U_M4_hermite,140893,demo/D084.mp4,keypoints/D084.npz,model_inputs/D084.npz
+D085,방금 → 몸 → 통증,방금 몸에 통증이 생겼어요.,compositional_training_keypoints,rtmw,REAL10,F,cmp1-9674df73b418110a_F_M4_hermite,141718,demo/D085.mp4,keypoints/D085.npz,model_inputs/D085.npz
+D086,목 → 붓다 → 구급차 → 돕다,목이 부었어요. 구급차의 도움이 필요해요.,compositional_training_keypoints,dwpose,REAL04,F,cmp1-736112c4a367bd15_F_M4_hermite,140769,demo/D086.mp4,keypoints/D086.npz,model_inputs/D086.npz
+D087,눈 → 상처 → 구급차 → 돕다,눈에 상처가 있어요. 구급차의 도움이 필요해요.,compositional_training_keypoints,rtmw,REAL04,R,cmp1-a3fd60abe4172c09_R_M4_hermite,142589,demo/D087.mp4,keypoints/D087.npz,model_inputs/D087.npz
+D088,입 → 붓다 → 구급차 → 돕다,입이 부었어요. 구급차의 도움이 필요해요.,compositional_training_keypoints,rtmw,REAL04,D,cmp1-95816c8dc07f3f9d_D_M4_hermite,141063,demo/D088.mp4,keypoints/D088.npz,model_inputs/D088.npz
+D089,목 → 화상 → 붓다 → 제발,목에 화상을 입고 부었어요. 제발 도와주세요.,compositional_training_keypoints,rtmw,REAL05,D,cmp1-ee9d284739e5fca5_D_M4_hermite,141470,demo/D089.mp4,keypoints/D089.npz,model_inputs/D089.npz
+D090,몸 → 쓰러지다 → 의사 → 돕다,몸이 쓰러졌어요. 의사의 도움이 필요해요.,compositional_training_keypoints,dwpose,REAL05,F,cmp1-292333fd1830fc0f_F_M4_hermite,140766,demo/D090.mp4,keypoints/D090.npz,model_inputs/D090.npz
+D091,얼굴 → 찔리다 → 구급차 → 돕다,얼굴이 찔렸어요. 구급차의 도움이 필요해요.,compositional_training_keypoints,rtmw,REAL05,U,cmp1-0b55799013d3d0a5_U_M4_hermite,141150,demo/D091.mp4,keypoints/D091.npz,model_inputs/D091.npz
+D092,두근거리다 → 쓰러지다 → 입원 → 가능,두근거리고 쓰러진 상태에서 입원 가능 표현이에요.,compositional_training_keypoints,rtmw,REAL07,F,cmp1-9ff908aa9e51203e_F_M4_hermite,141723,demo/D092.mp4,keypoints/D092.npz,model_inputs/D092.npz
+D093,떨다 → 쓰러지다 → 치료 → 가능,떨리고 쓰러진 상태에서 치료 가능 표현이에요.,compositional_training_keypoints,rtmw,REAL05,F,cmp1-d673ed6832e89b7f_F_M4_hermite,141027,demo/D093.mp4,keypoints/D093.npz,model_inputs/D093.npz
+D094,화상 → 쓰러지다 → 입원 → 가능,화상으로 쓰러진 상태에서 입원 가능 표현이에요.,compositional_training_keypoints,dwpose,REAL05,D,cmp1-fe58d4ffb3890bf6_D_M4_hermite,140716,demo/D094.mp4,keypoints/D094.npz,model_inputs/D094.npz
+D095,병원 → 다음 → 내리다,병원 다음에서 내리세요.,original_sentence_training_video,rtmw,REAL01,F,NIA_SL_SEN1493_REAL01_F,6366,demo/D095.mp4,keypoints/D095.npz,model_inputs/D095.npz
+D096,병원 → 다음 → 여기,병원 다음이 여기예요.,original_sentence_training_video,rtmw,REAL01,F,NIA_SL_SEN1651_REAL01_F,7371,demo/D096.mp4,keypoints/D096.npz,model_inputs/D096.npz
+D097,병원 → 다음 → 차내리다,병원 다음에서 차에서 내리세요.,original_sentence_training_video,rtmw,REAL01,F,NIA_SL_SEN1495_REAL01_F,6396,demo/D097.mp4,keypoints/D097.npz,model_inputs/D097.npz
+D098,병원 → 저기 → 다음 → 곳,병원은 저기 다음 장소에 있어요.,original_sentence_training_video,rtmw,REAL01,F,NIA_SL_SEN1496_REAL01_F,6411,demo/D098.mp4,keypoints/D098.npz,model_inputs/D098.npz
+D099,병원 → 저기 → 다음 → 도착 → 내리다,병원은 저기 다음에 도착해서 내리세요.,original_sentence_training_video,rtmw,REAL01,F,NIA_SL_SEN1657_REAL01_F,7461,demo/D099.mp4,keypoints/D099.npz,model_inputs/D099.npz
+D100,병원 → 저기 → 다음 → 도착 → 차내리다,병원은 저기 다음에 도착해서 차에서 내리세요.,original_sentence_training_video,rtmw,REAL01,F,NIA_SL_SEN1499_REAL01_F,6456,demo/D100.mp4,keypoints/D100.npz,model_inputs/D100.npz

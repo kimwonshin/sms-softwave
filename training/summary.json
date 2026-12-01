@@ -1,0 +1,406 @@
+{
+  "status": "verified",
+  "model_id": "rtmw-data-r5-tcn-u97-seed42",
+  "checkpoint_sha256": "039586501e031fc5ed8dbe80fa362337087a906e6ed5d66c5fd42726ffacae33",
+  "best_epoch": 16,
+  "vocabulary_size": 97,
+  "unsupported_labels": [
+    "다리"
+  ],
+  "mandatory_emergency": [
+    "가능",
+    "간호사",
+    "감염병",
+    "골절",
+    "괜찮다",
+    "구급차",
+    "급하다",
+    "나빠지다",
+    "눈",
+    "답답",
+    "당뇨병",
+    "돕다",
+    "두근거리다",
+    "듣다",
+    "떨다",
+    "머리",
+    "모르다",
+    "목",
+    "몸",
+    "방금",
+    "병원",
+    "불가능",
+    "붓다",
+    "상처",
+    "수어",
+    "숨차다",
+    "쓰러지다",
+    "아프다",
+    "알다",
+    "어떻게",
+    "얼굴",
+    "오른쪽",
+    "왼쪽",
+    "의사",
+    "임신",
+    "입",
+    "입원",
+    "제발",
+    "중독",
+    "찔리다",
+    "체온",
+    "치료",
+    "통역사",
+    "통증",
+    "팔",
+    "혈액형",
+    "화상",
+    "환자",
+    "회복"
+  ],
+  "logical_input_pool": 50309,
+  "actual_source_video_uids": 46259,
+  "compositional_pool": 4050,
+  "source_variant_records": 142827,
+  "used_source_variant_records": 139592,
+  "used_total_draws": 670784,
+  "unique_gloss_sequences": 1465,
+  "used_multi_gloss_sequences": 1401,
+  "logical_corpus_counts": {
+    "sentence": 41924,
+    "word": 4335,
+    "compositional": 4050
+  },
+  "source_variant_corpus_counts": {
+    "sentence": 125772,
+    "word": 13005,
+    "compositional": 4050
+  },
+  "used_record_corpus_counts": {
+    "sentence": 122556,
+    "word": 12993,
+    "compositional": 4043
+  },
+  "signers": [
+    "REAL01",
+    "REAL02",
+    "REAL03",
+    "REAL04",
+    "REAL05",
+    "REAL07",
+    "REAL09",
+    "REAL10",
+    "REAL11",
+    "REAL12",
+    "REAL13",
+    "REAL14",
+    "REAL15",
+    "REAL16"
+  ],
+  "angles": [
+    "D",
+    "F",
+    "L",
+    "R",
+    "U"
+  ],
+  "replay_checks": [
+    {
+      "epoch": 1,
+      "draws": 41924,
+      "source_counts": {
+        "mediapipe": 12650,
+        "rtmw": 14398,
+        "dwpose": 14876
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "word": 8385,
+        "synthetic": 4192
+      },
+      "frames": 3682102,
+      "unique_synthetic_groups": 1822,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 2,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14721,
+        "rtmw": 14757,
+        "mediapipe": 12446
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "synthetic": 4192,
+        "word": 8385
+      },
+      "frames": 3677772,
+      "unique_synthetic_groups": 1818,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 3,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14499,
+        "mediapipe": 12668,
+        "rtmw": 14757
+      },
+      "corpus_counts": {
+        "word": 8385,
+        "sentence": 29347,
+        "synthetic": 4192
+      },
+      "frames": 3680512,
+      "unique_synthetic_groups": 1830,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 4,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14813,
+        "mediapipe": 12638,
+        "rtmw": 14473
+      },
+      "corpus_counts": {
+        "word": 8385,
+        "sentence": 29347,
+        "synthetic": 4192
+      },
+      "frames": 3679384,
+      "unique_synthetic_groups": 1815,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 5,
+      "draws": 41924,
+      "source_counts": {
+        "mediapipe": 12568,
+        "rtmw": 14653,
+        "dwpose": 14703
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "synthetic": 4192,
+        "word": 8385
+      },
+      "frames": 3680900,
+      "unique_synthetic_groups": 1827,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 6,
+      "draws": 41924,
+      "source_counts": {
+        "rtmw": 14804,
+        "dwpose": 14495,
+        "mediapipe": 12625
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "synthetic": 4192,
+        "word": 8385
+      },
+      "frames": 3669830,
+      "unique_synthetic_groups": 1827,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 7,
+      "draws": 41924,
+      "source_counts": {
+        "mediapipe": 12533,
+        "rtmw": 14455,
+        "dwpose": 14936
+      },
+      "corpus_counts": {
+        "word": 8385,
+        "sentence": 29347,
+        "synthetic": 4192
+      },
+      "frames": 3681378,
+      "unique_synthetic_groups": 1836,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 8,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14815,
+        "mediapipe": 12312,
+        "rtmw": 14797
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "synthetic": 4192,
+        "word": 8385
+      },
+      "frames": 3681256,
+      "unique_synthetic_groups": 1826,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 9,
+      "draws": 41924,
+      "source_counts": {
+        "mediapipe": 12696,
+        "dwpose": 14546,
+        "rtmw": 14682
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "word": 8385,
+        "synthetic": 4192
+      },
+      "frames": 3674109,
+      "unique_synthetic_groups": 1825,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 10,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14849,
+        "rtmw": 14524,
+        "mediapipe": 12551
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "synthetic": 4192,
+        "word": 8385
+      },
+      "frames": 3678138,
+      "unique_synthetic_groups": 1821,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 11,
+      "draws": 41924,
+      "source_counts": {
+        "mediapipe": 12472,
+        "dwpose": 14679,
+        "rtmw": 14773
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "word": 8385,
+        "synthetic": 4192
+      },
+      "frames": 3680146,
+      "unique_synthetic_groups": 1825,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 12,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14352,
+        "rtmw": 14762,
+        "mediapipe": 12810
+      },
+      "corpus_counts": {
+        "synthetic": 4192,
+        "sentence": 29347,
+        "word": 8385
+      },
+      "frames": 3674839,
+      "unique_synthetic_groups": 1826,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 13,
+      "draws": 41924,
+      "source_counts": {
+        "rtmw": 14706,
+        "dwpose": 14785,
+        "mediapipe": 12433
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "word": 8385,
+        "synthetic": 4192
+      },
+      "frames": 3675553,
+      "unique_synthetic_groups": 1824,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 14,
+      "draws": 41924,
+      "source_counts": {
+        "dwpose": 14818,
+        "mediapipe": 12493,
+        "rtmw": 14613
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "word": 8385,
+        "synthetic": 4192
+      },
+      "frames": 3683077,
+      "unique_synthetic_groups": 1816,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 15,
+      "draws": 41924,
+      "source_counts": {
+        "rtmw": 14599,
+        "mediapipe": 12855,
+        "dwpose": 14470
+      },
+      "corpus_counts": {
+        "synthetic": 4192,
+        "sentence": 29347,
+        "word": 8385
+      },
+      "frames": 3677353,
+      "unique_synthetic_groups": 1828,
+      "all_written_exposure_counters_match": true
+    },
+    {
+      "epoch": 16,
+      "draws": 41924,
+      "source_counts": {
+        "mediapipe": 12584,
+        "dwpose": 14860,
+        "rtmw": 14480
+      },
+      "corpus_counts": {
+        "sentence": 29347,
+        "word": 8385,
+        "synthetic": 4192
+      },
+      "frames": 3678974,
+      "unique_synthetic_groups": 1825,
+      "all_written_exposure_counters_match": true
+    }
+  ],
+  "draw_order": "sampled draw positions before length bucket batching; not claimed optimizer minibatch order",
+  "reconstruction": "deterministic frozen sampling code and inputs; each of16epochs matched written token/source/corpus/frame/order/unique sample exposure logs",
+  "manifest_hashes": {
+    "triple_train.jsonl": "15f87b0822acdd3efd41e5254dcfa6181af2e792dde71be0e23a266c069805c1",
+    "synthetic_dwpose_train.jsonl": "9af54d698ef58491cc25fbccdec68558b00f3b75f2a33c32a44014aab2ce8df6",
+    "synthetic_rtmw_train.jsonl": "275c998eae0ca3cd5e00972712bc432566ae0bcd479cc9b2bca6b78a9c9afa6a"
+  },
+  "campaign_code_sha256": "3fe2185a96f06fa1d39feef671822ba0c01ba1d14de7a69d0ea0b485fe575225",
+  "sampling_code_sha256": "f48ecc295c5ff6f08c95c51ce37e1f0a4c493e6338e3e08386b9779cfe1a7ba0",
+  "inventory_scope": "complete eligible and actually-used records, sequences, parents, cache offsets and usage; feature tensors are addressed by cache IDs, not embedded",
+  "videos_scope": "curated booth100 and per-label97 references, separately tagged original/cut segment/compositional keypoint preview",
+  "index_schema": {
+    "epoch_draws": [
+      "epoch",
+      "draw_position_before_length_bucketing",
+      "record_index"
+    ],
+    "record_index": "1-based stable row index into eligible_records.jsonl.gz",
+    "used_records": "used_record_indices.csv.gz links to complete eligible attributes without duplicating them"
+  },
+  "used_unique_original_video_uids": 46259,
+  "used_unique_original_corpus_counts": {
+    "sentence": 41924,
+    "word": 4335
+  }
+}
